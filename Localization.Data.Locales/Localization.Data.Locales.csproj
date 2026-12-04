@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <AssemblyName>MASS4.Localization.Data.Locales</AssemblyName>
+        <RootNamespace>MASS4.Localization.Data.Locales</RootNamespace>
+        <PackageId>MASS4.Localization.Data.Locales</PackageId>
+        <Version>6.0.0</Version>
+        <Authors>Bruno Massa</Authors>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <IsAotCompatible>true</IsAotCompatible>
+        <PackageLicenseExpression>MIT AND Unicode-3.0</PackageLicenseExpression>
+        <Description>Pinned CLDR locale-parent and likely-subtag data for MASS4.Localization fallback policies.</Description>
+    </PropertyGroup>
+    <ItemGroup>
+        <None Include="../README.md" Pack="true" PackagePath="/"/>
+        <ProjectReference Include="../Localization.Abstractions/Localization.Abstractions.csproj"/>
+        <EmbeddedResource Include="locale-data.bin" LogicalName="MASS4.Localization.Data.Locales.locale-data.bin"/>
+        <None Include="../LICENSE" Pack="true" PackagePath="/"/>
+        <None Include="../LICENSE-UNICODE" Pack="true" PackagePath="/"/>
+    </ItemGroup>
+</Project>

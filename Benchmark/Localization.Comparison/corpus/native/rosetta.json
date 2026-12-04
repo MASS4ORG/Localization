@@ -1,0 +1,456 @@
+{
+  "cases": {
+    "en.plural.one": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} file",
+        "other": "{{count}} files"
+      }
+    },
+    "en.plural.other": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} file",
+        "other": "{{count}} files"
+      }
+    },
+    "en.plural.zero": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} file",
+        "other": "{{count}} files"
+      }
+    },
+    "en.plural.negative": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} file",
+        "other": "{{count}} files"
+      }
+    },
+    "en.plural.grouping": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} file",
+        "other": "{{count}} files"
+      }
+    },
+    "en.plural.visible-fraction": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} file",
+        "other": "{{count}} files"
+      }
+    },
+    "en.plural.exact-zero": null,
+    "en.plural.exact-ordering": null,
+    "en.plural.no-space-before-brace": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} file",
+        "other": "{{count}} files"
+      }
+    },
+    "en.plural.multiline": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} file",
+        "other": "{{count}} files"
+      }
+    },
+    "en.plural.offset": null,
+    "en.plural.by-name.one": {
+      "call": "plural",
+      "selector": "n",
+      "variants": {
+        "one": "{{n}} apple",
+        "other": "{{n}} apples"
+      }
+    },
+    "en.plural.by-name.other": {
+      "call": "plural",
+      "selector": "n",
+      "variants": {
+        "one": "{{n}} apple",
+        "other": "{{n}} apples"
+      }
+    },
+    "en.plural.two-arguments": null,
+    "en.plural.two-arguments-with-count": null,
+    "en.hash.outside-plural": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "Item #{{index}}: {{count}} vote",
+        "other": "Item #{{index}}: {{count}} votes"
+      }
+    },
+    "en.hash.literal-with-count": {
+      "call": "get",
+      "pattern": "Rank #1"
+    },
+    "en.hash.literal-without-count": {
+      "call": "get",
+      "pattern": "Rank #1"
+    },
+    "en.hash.inside-select": {
+      "call": "get",
+      "pattern": "# items"
+    },
+    "en.count.implicit": {
+      "call": "get",
+      "pattern": "{{count}} files"
+    },
+    "en.count.dropped-by-values": {
+      "call": "get",
+      "pattern": "{{count}} files"
+    },
+    "ar.plural.zero": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "zero": "لا ملفات",
+        "one": "ملف واحد",
+        "two": "ملفان",
+        "few": "بضعة ملفات",
+        "many": "ملفات كثيرة",
+        "other": "ملفات"
+      }
+    },
+    "ar.plural.one": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "zero": "لا ملفات",
+        "one": "ملف واحد",
+        "two": "ملفان",
+        "few": "بضعة ملفات",
+        "many": "ملفات كثيرة",
+        "other": "ملفات"
+      }
+    },
+    "ar.plural.two": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "zero": "لا ملفات",
+        "one": "ملف واحد",
+        "two": "ملفان",
+        "few": "بضعة ملفات",
+        "many": "ملفات كثيرة",
+        "other": "ملفات"
+      }
+    },
+    "ar.plural.few": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "zero": "لا ملفات",
+        "one": "ملف واحد",
+        "two": "ملفان",
+        "few": "بضعة ملفات",
+        "many": "ملفات كثيرة",
+        "other": "ملفات"
+      }
+    },
+    "ar.plural.many": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "zero": "لا ملفات",
+        "one": "ملف واحد",
+        "two": "ملفان",
+        "few": "بضعة ملفات",
+        "many": "ملفات كثيرة",
+        "other": "ملفات"
+      }
+    },
+    "ar.plural.other": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "zero": "لا ملفات",
+        "one": "ملف واحد",
+        "two": "ملفان",
+        "few": "بضعة ملفات",
+        "many": "ملفات كثيرة",
+        "other": "ملفات"
+      }
+    },
+    "pl.plural.one": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} plik",
+        "few": "{{count}} pliki",
+        "many": "{{count}} plików",
+        "other": "{{count}} pliku"
+      }
+    },
+    "pl.plural.few": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} plik",
+        "few": "{{count}} pliki",
+        "many": "{{count}} plików",
+        "other": "{{count}} pliku"
+      }
+    },
+    "pl.plural.many": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} plik",
+        "few": "{{count}} pliki",
+        "many": "{{count}} plików",
+        "other": "{{count}} pliku"
+      }
+    },
+    "pl.plural.teen": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} plik",
+        "few": "{{count}} pliki",
+        "many": "{{count}} plików",
+        "other": "{{count}} pliku"
+      }
+    },
+    "pl.plural.fraction": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} plik",
+        "few": "{{count}} pliki",
+        "many": "{{count}} plików",
+        "other": "{{count}} pliku"
+      }
+    },
+    "ru.plural.one": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} файл",
+        "few": "{{count}} файла",
+        "many": "{{count}} файлов",
+        "other": "{{count}} файла"
+      }
+    },
+    "ru.plural.few": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} файл",
+        "few": "{{count}} файла",
+        "many": "{{count}} файлов",
+        "other": "{{count}} файла"
+      }
+    },
+    "ru.plural.many": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} файл",
+        "few": "{{count}} файла",
+        "many": "{{count}} файлов",
+        "other": "{{count}} файла"
+      }
+    },
+    "ru.plural.fraction": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} файл",
+        "few": "{{count}} файла",
+        "many": "{{count}} файлов",
+        "other": "{{count}} файла"
+      }
+    },
+    "ja.plural.other-only": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "other": "{{count}}個のファイル"
+      }
+    },
+    "ja.plural.english-shaped": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} file",
+        "other": "{{count}} files"
+      }
+    },
+    "pt-BR.plural.zero": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} arquivo",
+        "other": "{{count}} arquivos"
+      }
+    },
+    "pt-PT.plural.zero": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} arquivo",
+        "other": "{{count}} arquivos"
+      }
+    },
+    "pt-BR.plural.fraction": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} arquivo",
+        "other": "{{count}} arquivos"
+      }
+    },
+    "pt-PT.plural.fraction": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} arquivo",
+        "other": "{{count}} arquivos"
+      }
+    },
+    "pt-BR.plural.million": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} arquivo",
+        "other": "{{count}} arquivos"
+      }
+    },
+    "fr.plural.million": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} fichier",
+        "many": "{{count}} de fichiers",
+        "other": "{{count}} fichiers"
+      }
+    },
+    "fr.plural.fraction": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "{{count}} fichier",
+        "many": "{{count}} de fichiers",
+        "other": "{{count}} fichiers"
+      }
+    },
+    "en.select.female": {
+      "call": "gender",
+      "selector": "gender",
+      "variants": {
+        "female": "She liked your post.",
+        "male": "He liked your post.",
+        "other": "They liked your post."
+      }
+    },
+    "en.select.unknown": {
+      "call": "gender",
+      "selector": "gender",
+      "variants": {
+        "female": "She liked your post.",
+        "male": "He liked your post.",
+        "other": "They liked your post."
+      }
+    },
+    "en.select.missing": {
+      "call": "gender",
+      "selector": "gender",
+      "variants": {
+        "female": "She liked your post.",
+        "male": "He liked your post.",
+        "other": "They liked your post."
+      }
+    },
+    "en.select.non-gender": null,
+    "en.select.suffix-collision": null,
+    "en.nested.gender-plural-interpolation": null,
+    "pl.nested.gender-plural-interpolation": null,
+    "pt-BR.nested.gender-plural-interpolation": null,
+    "en.nested.select-in-plural": null,
+    "en.escape.doubled-apostrophe": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "It's {{count}} file",
+        "other": "It's {{count}} files"
+      }
+    },
+    "en.escape.quoted-braces": {
+      "call": "get",
+      "pattern": "Use {name} literally"
+    },
+    "en.escape.lone-apostrophe": {
+      "call": "get",
+      "pattern": "Don't Save"
+    },
+    "en.malformed.unclosed": {
+      "call": "get",
+      "pattern": "Set {{x"
+    },
+    "en.malformed.empty-argument": {
+      "call": "get",
+      "pattern": "Value: {{}}"
+    },
+    "en.malformed.keyword-case": null,
+    "en.simple.missing": {
+      "call": "get",
+      "pattern": "{{name}} joined"
+    },
+    "en.simple.positional-missing": {
+      "call": "get",
+      "pattern": "{{0}} joined"
+    },
+    "en.simple.decimal-thread-culture": {
+      "call": "get",
+      "pattern": "{{amount}} coins"
+    },
+    "pt-BR.simple.decimal-invariant-thread": {
+      "call": "get",
+      "pattern": "{{amount}} moedas"
+    },
+    "en.simple.double": {
+      "call": "get",
+      "pattern": "Ratio {{ratio}}"
+    },
+    "en.simple.boolean": {
+      "call": "get",
+      "pattern": "Enabled: {{flag}}"
+    },
+    "en.number.argument": null,
+    "pt-BR.number.argument": null,
+    "en.date.short": null,
+    "en.selectordinal": null,
+    "en.selectordinal.teen": null,
+    "ar.rtl.latin-name": {
+      "call": "get",
+      "pattern": "{{name}} أرسل رسالة"
+    },
+    "en.rtl.arabic-name": {
+      "call": "get",
+      "pattern": "{{name}} sent you a file"
+    },
+    "he.rtl.number": {
+      "call": "plural",
+      "selector": "count",
+      "variants": {
+        "one": "קובץ אחד",
+        "two": "שני קבצים",
+        "other": "{{count}} קבצים"
+      }
+    }
+  }
+}

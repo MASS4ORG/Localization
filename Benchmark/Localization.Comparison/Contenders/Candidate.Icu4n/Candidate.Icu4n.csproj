@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <ItemGroup>
+        <PackageReference Include="ICU4N" Version="[60.1.0-alpha.440]" />
+    </ItemGroup>
+
+</Project>

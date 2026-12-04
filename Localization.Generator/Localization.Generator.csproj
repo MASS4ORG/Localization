@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk"
+         TreatAsLocalProperty="PublishAot;PublishTrimmed;RuntimeIdentifier;SelfContained;IsAotCompatible">
+    <PropertyGroup>
+        <TargetFrameworks></TargetFrameworks>
+        <TargetFramework>netstandard2.0</TargetFramework>
+        <PublishAot>false</PublishAot>
+        <PublishTrimmed>false</PublishTrimmed>
+        <IsAotCompatible>false</IsAotCompatible>
+        <RuntimeIdentifier></RuntimeIdentifier>
+        <SelfContained>false</SelfContained>
+        <AssemblyName>MASS4.Localization.Generator</AssemblyName>
+        <RootNamespace>MASS4.Localization.Generator</RootNamespace>
+        <ImplicitUsings>disable</ImplicitUsings>
+        <IsPackable>false</IsPackable>
+        <SignAssembly>true</SignAssembly>
+        <AssemblyOriginatorKeyFile>../Localization/MessageFormat.snk</AssemblyOriginatorKeyFile>
+        <EnforceExtendedAnalyzerRules>true</EnforceExtendedAnalyzerRules>
+    </PropertyGroup>
+    <ItemGroup>
+        <EmbeddedResource Include="data/plurals.xml"/>
+        <EmbeddedResource Include="data/ordinals.xml"/>
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" PrivateAssets="all" />
+    <PackageReference Include="PolySharp" Version="1.17.1" PrivateAssets="all" />
+    </ItemGroup>
+</Project>

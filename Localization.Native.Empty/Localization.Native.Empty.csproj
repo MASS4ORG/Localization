@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>Hardgate.Empty</AssemblyName></PropertyGroup>
+
+    <!-- Size baseline: the shared host with no localization library -->
+
+</Project>

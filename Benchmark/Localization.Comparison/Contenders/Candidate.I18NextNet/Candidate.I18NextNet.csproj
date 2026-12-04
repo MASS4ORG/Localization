@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <ItemGroup>
+        <PackageReference Include="MessageFormat" Version="[3.0.0]" />
+        <PackageReference Include="I18Next.Net" Version="[2.0.0]" />
+        <PackageReference Include="I18Next.Net.ICU" Version="[2.0.0]" />
+    </ItemGroup>
+
+</Project>

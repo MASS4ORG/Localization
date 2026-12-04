@@ -1,0 +1,1610 @@
+{
+  "cases": [
+    {
+      "locale": "pt-BR",
+      "message": "Arquivo",
+      "id": "pt-BR.file",
+      "reference": "Arquivo",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Editar",
+      "id": "pt-BR.edit",
+      "reference": "Editar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Exibir",
+      "id": "pt-BR.view",
+      "reference": "Exibir",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Projeto",
+      "id": "pt-BR.project",
+      "reference": "Projeto",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Executar",
+      "id": "pt-BR.run",
+      "reference": "Executar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Temas",
+      "id": "pt-BR.themes",
+      "reference": "Temas",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Localização",
+      "id": "pt-BR.localization",
+      "reference": "Localização",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Desfazer",
+      "id": "pt-BR.undo",
+      "reference": "Desfazer",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Alguns documentos têm alterações não salvas. Salvá-los antes de sair do projeto?",
+      "id": "pt-BR.some-documents-have-unsaved-changes-save-them-be",
+      "reference": "Alguns documentos têm alterações não salvas. Salvá-los antes de sair do projeto?",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Refazer",
+      "id": "pt-BR.redo",
+      "reference": "Refazer",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Desempacotar prefab",
+      "id": "pt-BR.unpack-prefab",
+      "reference": "Desempacotar prefab",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Desempacotar e continuar",
+      "id": "pt-BR.unpack-and-continue",
+      "reference": "Desempacotar e continuar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "\"{0}\" faz parte da instância de prefab \"{1}\". Desempacotar a instância para alterá-lo?",
+      "id": "pt-BR.0-is-part-of-the-prefab-instance-1-unpack-the-in",
+      "reference": "\"Main.scene\" faz parte da instância de prefab \"House\". Desempacotar a instância para alterá-lo?",
+      "values": {
+        "0": "Main.scene",
+        "1": "House"
+      }
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Inglês",
+      "id": "pt-BR.english",
+      "reference": "Inglês",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Português (Brasil)",
+      "id": "pt-BR.portugu-s-brasil",
+      "reference": "Português (Brasil)",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Novo projeto…",
+      "id": "pt-BR.new-project",
+      "reference": "Novo projeto…",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Abrir…",
+      "id": "pt-BR.open",
+      "reference": "Abrir…",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Salvar",
+      "id": "pt-BR.save",
+      "reference": "Salvar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Salvar tudo",
+      "id": "pt-BR.save-all",
+      "reference": "Salvar tudo",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Configurações do projeto…",
+      "id": "pt-BR.project-settings",
+      "reference": "Configurações do projeto…",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Recompilar",
+      "id": "pt-BR.recompile",
+      "reference": "Recompilar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Reimportar recursos",
+      "id": "pt-BR.reimport-assets",
+      "reference": "Reimportar recursos",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Avançar quadro",
+      "id": "pt-BR.step-frame",
+      "reference": "Avançar quadro",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Exportar",
+      "id": "pt-BR.export",
+      "reference": "Exportar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Perfis de build…",
+      "id": "pt-BR.build-profiles",
+      "reference": "Perfis de build…",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Sair",
+      "id": "pt-BR.exit",
+      "reference": "Sair",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Ajuda",
+      "id": "pt-BR.help",
+      "reference": "Ajuda",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Sobre o Turian Studio",
+      "id": "pt-BR.about-turian-studio",
+      "reference": "Sobre o Turian Studio",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Executar",
+      "id": "pt-BR.play",
+      "reference": "Executar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Parar",
+      "id": "pt-BR.stop",
+      "reference": "Parar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Pausar",
+      "id": "pt-BR.pause",
+      "reference": "Pausar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Retomar",
+      "id": "pt-BR.resume",
+      "reference": "Retomar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Compilar e executar",
+      "id": "pt-BR.build-run",
+      "reference": "Compilar e executar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Parar autônomo",
+      "id": "pt-BR.stop-standalone",
+      "reference": "Parar autônomo",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Executar cena inicial",
+      "id": "pt-BR.play-startup-scene",
+      "reference": "Executar cena inicial",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Configurações…",
+      "id": "pt-BR.settings",
+      "reference": "Configurações…",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Aplicativo",
+      "id": "pt-BR.player",
+      "reference": "Aplicativo",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Entrada",
+      "id": "pt-BR.input",
+      "reference": "Entrada",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Gráficos",
+      "id": "pt-BR.graphics",
+      "reference": "Gráficos",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Atalhos de teclado…",
+      "id": "pt-BR.keyboard-shortcuts",
+      "reference": "Atalhos de teclado…",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Nova cena",
+      "id": "pt-BR.new-scene",
+      "reference": "Nova cena",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Árvore de cena",
+      "id": "pt-BR.scene-tree",
+      "reference": "Árvore de cena",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Inspetor",
+      "id": "pt-BR.inspector",
+      "reference": "Inspetor",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Cena",
+      "id": "pt-BR.scene",
+      "reference": "Cena",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Jogo",
+      "id": "pt-BR.game",
+      "reference": "Jogo",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Recursos",
+      "id": "pt-BR.assets",
+      "reference": "Recursos",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Saída",
+      "id": "pt-BR.output",
+      "reference": "Saída",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Configurações",
+      "id": "pt-BR.settings-2",
+      "reference": "Configurações",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Atalhos",
+      "id": "pt-BR.shortcuts",
+      "reference": "Atalhos",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Alterações não salvas",
+      "id": "pt-BR.unsaved-changes",
+      "reference": "Alterações não salvas",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Não salvar",
+      "id": "pt-BR.don-t-save",
+      "reference": "Não salvar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Cancelar",
+      "id": "pt-BR.cancel",
+      "reference": "Cancelar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "{0} tem alterações não salvas. Salvar antes de fechar?",
+      "id": "pt-BR.0-has-unsaved-changes-save-them-before-closing",
+      "reference": "Main.scene tem alterações não salvas. Salvar antes de fechar?",
+      "values": {
+        "0": "Main.scene"
+      }
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Alguns documentos têm alterações não salvas. Salvar antes de sair?",
+      "id": "pt-BR.some-documents-have-unsaved-changes-save-them-be-2",
+      "reference": "Alguns documentos têm alterações não salvas. Salvar antes de sair?",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Versão",
+      "id": "pt-BR.version",
+      "reference": "Versão",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Compilado em",
+      "id": "pt-BR.built",
+      "reference": "Compilado em",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Documentação e comunidade",
+      "id": "pt-BR.documentation-community",
+      "reference": "Documentação e comunidade",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Documentação",
+      "id": "pt-BR.documentation",
+      "reference": "Documentação",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Blog",
+      "id": "pt-BR.blog",
+      "reference": "Blog",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Registro de alterações",
+      "id": "pt-BR.changelog",
+      "reference": "Registro de alterações",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Discord",
+      "id": "pt-BR.discord",
+      "reference": "Discord",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Matrix",
+      "id": "pt-BR.matrix",
+      "reference": "Matrix",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Problemas",
+      "id": "pt-BR.issues",
+      "reference": "Problemas",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Colaboradores",
+      "id": "pt-BR.contributors",
+      "reference": "Colaboradores",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Fechar",
+      "id": "pt-BR.close",
+      "reference": "Fechar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Agrupar",
+      "id": "pt-BR.collapse",
+      "reference": "Agrupar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Erros",
+      "id": "pt-BR.errors",
+      "reference": "Erros",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Avisos",
+      "id": "pt-BR.warnings",
+      "reference": "Avisos",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Depuração",
+      "id": "pt-BR.debug",
+      "reference": "Depuração",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Filtrar saída",
+      "id": "pt-BR.filter-output",
+      "reference": "Filtrar saída",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Limpar",
+      "id": "pt-BR.clear",
+      "reference": "Limpar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Mostrar horário",
+      "id": "pt-BR.show-timestamp",
+      "reference": "Mostrar horário",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Fonte monoespaçada",
+      "id": "pt-BR.monospace",
+      "reference": "Fonte monoespaçada",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Limpar ao executar",
+      "id": "pt-BR.clear-on-play",
+      "reference": "Limpar ao executar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Limpar ao compilar",
+      "id": "pt-BR.clear-on-build",
+      "reference": "Limpar ao compilar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Limpar ao recompilar",
+      "id": "pt-BR.clear-on-recompile",
+      "reference": "Limpar ao recompilar",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Linhas por entrada",
+      "id": "pt-BR.entry-lines",
+      "reference": "Linhas por entrada",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Usuário",
+      "id": "pt-BR.user",
+      "reference": "Usuário",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Projeto",
+      "id": "pt-BR.workspace",
+      "reference": "Projeto",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Buscar configurações",
+      "id": "pt-BR.search-settings",
+      "reference": "Buscar configurações",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Abrir settings.json",
+      "id": "pt-BR.open-settings-json",
+      "reference": "Abrir settings.json",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Esta página não tem opções editáveis.",
+      "id": "pt-BR.this-page-has-no-editable-options",
+      "reference": "Esta página não tem opções editáveis.",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Abra um projeto para editar as configurações dele.",
+      "id": "pt-BR.open-a-project-to-edit-the-settings-stored-with",
+      "reference": "Abra um projeto para editar as configurações dele.",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Nenhuma configuração corresponde ao filtro.",
+      "id": "pt-BR.no-setting-matches-the-filter",
+      "reference": "Nenhuma configuração corresponde ao filtro.",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Não há configurações neste escopo.",
+      "id": "pt-BR.nothing-is-registered-in-this-scope",
+      "reference": "Não há configurações neste escopo.",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Editor",
+      "id": "pt-BR.editor",
+      "reference": "Editor",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Geral",
+      "id": "pt-BR.general",
+      "reference": "Geral",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Aparência",
+      "id": "pt-BR.appearance",
+      "reference": "Aparência",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Visualizador de cena",
+      "id": "pt-BR.scene-viewer",
+      "reference": "Visualizador de cena",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Navegador de recursos",
+      "id": "pt-BR.asset-browser",
+      "reference": "Navegador de recursos",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Projetos recentes",
+      "id": "pt-BR.recent-projects",
+      "reference": "Projetos recentes",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Câmera",
+      "id": "pt-BR.camera",
+      "reference": "Câmera",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Studio",
+      "id": "pt-BR.studio",
+      "reference": "Studio",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Tema e tamanho da interface do editor.",
+      "id": "pt-BR.theme-and-the-size-of-the-editor-s-own-interface",
+      "reference": "Tema e tamanho da interface do editor.",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Tamanho do texto",
+      "id": "pt-BR.text-size",
+      "reference": "Tamanho do texto",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Tamanho base do texto do editor em pontos.",
+      "id": "pt-BR.base-editor-text-size-in-points",
+      "reference": "Tamanho base do texto do editor em pontos.",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Escala",
+      "id": "pt-BR.zoom",
+      "reference": "Escala",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Ajusta o tamanho de botões, linhas e abas.",
+      "id": "pt-BR.scales-what-the-editor-measures-button-row-and-t",
+      "reference": "Ajusta o tamanho de botões, linhas e abas.",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Idioma",
+      "id": "pt-BR.language",
+      "reference": "Idioma",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Idioma da interface do editor.",
+      "id": "pt-BR.the-language-of-the-editor-interface",
+      "reference": "Idioma da interface do editor.",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Velocidade de movimento",
+      "id": "pt-BR.move-speed",
+      "reference": "Velocidade de movimento",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Metros por segundo com WASD. Segurar Shift quadruplica a velocidade.",
+      "id": "pt-BR.metres-per-second-with-wasd-holding-shift-is-fou",
+      "reference": "Metros por segundo com WASD. Segurar Shift quadruplica a velocidade.",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Sensibilidade da câmera",
+      "id": "pt-BR.look-sensitivity",
+      "reference": "Sensibilidade da câmera",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Radianos de rotação por pixel de movimento do ponteiro.",
+      "id": "pt-BR.radians-the-view-turns-per-pixel-of-pointer-trav",
+      "reference": "Radianos de rotação por pixel de movimento do ponteiro.",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Fração do zoom",
+      "id": "pt-BR.zoom-fraction",
+      "reference": "Fração do zoom",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Fração da velocidade de movimento percorrida por passo da roda.",
+      "id": "pt-BR.fraction-of-the-move-speed-one-scroll-notch-trav",
+      "reference": "Fração da velocidade de movimento percorrida por passo da roda.",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Mostrar extensões de arquivo",
+      "id": "pt-BR.show-file-extensions",
+      "reference": "Mostrar extensões de arquivo",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Exibe extensões na árvore de recursos.",
+      "id": "pt-BR.display-extensions-in-the-asset-tree",
+      "reference": "Exibe extensões na árvore de recursos.",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Expandir componentes automaticamente",
+      "id": "pt-BR.auto-expand-components",
+      "reference": "Expandir componentes automaticamente",
+      "values": {}
+    },
+    {
+      "locale": "pt-BR",
+      "message": "Abre os componentes de um nó recém-selecionado.",
+      "id": "pt-BR.start-a-newly-selected-node-s-components-open",
+      "reference": "Abre os componentes de um nó recém-selecionado.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "File",
+      "id": "en.file-2",
+      "reference": "File",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Edit",
+      "id": "en.edit-2",
+      "reference": "Edit",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "View",
+      "id": "en.view-2",
+      "reference": "View",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Project",
+      "id": "en.project-2",
+      "reference": "Project",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Run",
+      "id": "en.run-2",
+      "reference": "Run",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Themes",
+      "id": "en.themes-2",
+      "reference": "Themes",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Localization",
+      "id": "en.localization-2",
+      "reference": "Localization",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Undo",
+      "id": "en.undo-2",
+      "reference": "Undo",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Some documents have unsaved changes. Save them before leaving the project?",
+      "id": "en.some-documents-have-unsaved-changes-save-them-be-3",
+      "reference": "Some documents have unsaved changes. Save them before leaving the project?",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Redo",
+      "id": "en.redo-2",
+      "reference": "Redo",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Unpack Prefab",
+      "id": "en.unpack-prefab-2",
+      "reference": "Unpack Prefab",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Unpack and Continue",
+      "id": "en.unpack-and-continue-2",
+      "reference": "Unpack and Continue",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "\"{0}\" is part of the prefab instance \"{1}\". Unpack the instance to change it?",
+      "id": "en.0-is-part-of-the-prefab-instance-1-unpack-the-in-2",
+      "reference": "\"Main.scene\" is part of the prefab instance \"House\". Unpack the instance to change it?",
+      "values": {
+        "0": "Main.scene",
+        "1": "House"
+      }
+    },
+    {
+      "locale": "en",
+      "message": "English",
+      "id": "en.english-2",
+      "reference": "English",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Português (Brasil)",
+      "id": "en.portugu-s-brasil-2",
+      "reference": "Português (Brasil)",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "New Project…",
+      "id": "en.new-project-2",
+      "reference": "New Project…",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Open…",
+      "id": "en.open-2",
+      "reference": "Open…",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Save",
+      "id": "en.save-2",
+      "reference": "Save",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Save All",
+      "id": "en.save-all-2",
+      "reference": "Save All",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Project Settings…",
+      "id": "en.project-settings-2",
+      "reference": "Project Settings…",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Recompile",
+      "id": "en.recompile-2",
+      "reference": "Recompile",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Reimport Assets",
+      "id": "en.reimport-assets-2",
+      "reference": "Reimport Assets",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Step Frame",
+      "id": "en.step-frame-2",
+      "reference": "Step Frame",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Export",
+      "id": "en.export-2",
+      "reference": "Export",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Build Profiles…",
+      "id": "en.build-profiles-2",
+      "reference": "Build Profiles…",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Exit",
+      "id": "en.exit-2",
+      "reference": "Exit",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Help",
+      "id": "en.help-2",
+      "reference": "Help",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "About Turian Studio",
+      "id": "en.about-turian-studio-2",
+      "reference": "About Turian Studio",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Play",
+      "id": "en.play-2",
+      "reference": "Play",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Stop",
+      "id": "en.stop-2",
+      "reference": "Stop",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Pause",
+      "id": "en.pause-2",
+      "reference": "Pause",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Resume",
+      "id": "en.resume-2",
+      "reference": "Resume",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Build & Run",
+      "id": "en.build-run-2",
+      "reference": "Build & Run",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Stop Standalone",
+      "id": "en.stop-standalone-2",
+      "reference": "Stop Standalone",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Play Startup Scene",
+      "id": "en.play-startup-scene-2",
+      "reference": "Play Startup Scene",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Settings…",
+      "id": "en.settings-3",
+      "reference": "Settings…",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Player",
+      "id": "en.player-2",
+      "reference": "Player",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Input",
+      "id": "en.input-2",
+      "reference": "Input",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Graphics",
+      "id": "en.graphics-2",
+      "reference": "Graphics",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Keyboard Shortcuts…",
+      "id": "en.keyboard-shortcuts-2",
+      "reference": "Keyboard Shortcuts…",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "New Scene",
+      "id": "en.new-scene-2",
+      "reference": "New Scene",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Scene Tree",
+      "id": "en.scene-tree-2",
+      "reference": "Scene Tree",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Inspector",
+      "id": "en.inspector-2",
+      "reference": "Inspector",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Scene",
+      "id": "en.scene-2",
+      "reference": "Scene",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Game",
+      "id": "en.game-2",
+      "reference": "Game",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Assets",
+      "id": "en.assets-2",
+      "reference": "Assets",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Output",
+      "id": "en.output-2",
+      "reference": "Output",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Settings",
+      "id": "en.settings-4",
+      "reference": "Settings",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Shortcuts",
+      "id": "en.shortcuts-2",
+      "reference": "Shortcuts",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Unsaved Changes",
+      "id": "en.unsaved-changes-2",
+      "reference": "Unsaved Changes",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Don't Save",
+      "id": "en.don-t-save-2",
+      "reference": "Don't Save",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Cancel",
+      "id": "en.cancel-2",
+      "reference": "Cancel",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "{0} has unsaved changes. Save them before closing?",
+      "id": "en.0-has-unsaved-changes-save-them-before-closing-2",
+      "reference": "Main.scene has unsaved changes. Save them before closing?",
+      "values": {
+        "0": "Main.scene"
+      }
+    },
+    {
+      "locale": "en",
+      "message": "Some documents have unsaved changes. Save them before exiting?",
+      "id": "en.some-documents-have-unsaved-changes-save-them-be-4",
+      "reference": "Some documents have unsaved changes. Save them before exiting?",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Version",
+      "id": "en.version-2",
+      "reference": "Version",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Built",
+      "id": "en.built-2",
+      "reference": "Built",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Documentation & Community",
+      "id": "en.documentation-community-2",
+      "reference": "Documentation & Community",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Documentation",
+      "id": "en.documentation-2",
+      "reference": "Documentation",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Blog",
+      "id": "en.blog-2",
+      "reference": "Blog",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Changelog",
+      "id": "en.changelog-2",
+      "reference": "Changelog",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Discord",
+      "id": "en.discord-2",
+      "reference": "Discord",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Matrix",
+      "id": "en.matrix-2",
+      "reference": "Matrix",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Issues",
+      "id": "en.issues-2",
+      "reference": "Issues",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Contributors",
+      "id": "en.contributors-2",
+      "reference": "Contributors",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Close",
+      "id": "en.close-2",
+      "reference": "Close",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Collapse",
+      "id": "en.collapse-2",
+      "reference": "Collapse",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Errors",
+      "id": "en.errors-2",
+      "reference": "Errors",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Warnings",
+      "id": "en.warnings-2",
+      "reference": "Warnings",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Debug",
+      "id": "en.debug-2",
+      "reference": "Debug",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Filter output",
+      "id": "en.filter-output-2",
+      "reference": "Filter output",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Clear",
+      "id": "en.clear-2",
+      "reference": "Clear",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Show Timestamp",
+      "id": "en.show-timestamp-2",
+      "reference": "Show Timestamp",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Monospace",
+      "id": "en.monospace-2",
+      "reference": "Monospace",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Clear on Play",
+      "id": "en.clear-on-play-2",
+      "reference": "Clear on Play",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Clear on Build",
+      "id": "en.clear-on-build-2",
+      "reference": "Clear on Build",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Clear on Recompile",
+      "id": "en.clear-on-recompile-2",
+      "reference": "Clear on Recompile",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Entry lines",
+      "id": "en.entry-lines-2",
+      "reference": "Entry lines",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "User",
+      "id": "en.user-2",
+      "reference": "User",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Workspace",
+      "id": "en.workspace-2",
+      "reference": "Workspace",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Search settings",
+      "id": "en.search-settings-2",
+      "reference": "Search settings",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Open settings.json",
+      "id": "en.open-settings-json-2",
+      "reference": "Open settings.json",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "This page has no editable options.",
+      "id": "en.this-page-has-no-editable-options-2",
+      "reference": "This page has no editable options.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Open a project to edit the settings stored with it.",
+      "id": "en.open-a-project-to-edit-the-settings-stored-with-2",
+      "reference": "Open a project to edit the settings stored with it.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "No setting matches the filter.",
+      "id": "en.no-setting-matches-the-filter-2",
+      "reference": "No setting matches the filter.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Nothing is registered in this scope.",
+      "id": "en.nothing-is-registered-in-this-scope-2",
+      "reference": "Nothing is registered in this scope.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Editor",
+      "id": "en.editor-2",
+      "reference": "Editor",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "General",
+      "id": "en.general-2",
+      "reference": "General",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Appearance",
+      "id": "en.appearance-2",
+      "reference": "Appearance",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Scene Viewer",
+      "id": "en.scene-viewer-2",
+      "reference": "Scene Viewer",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Asset Browser",
+      "id": "en.asset-browser-2",
+      "reference": "Asset Browser",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Recent Projects",
+      "id": "en.recent-projects-2",
+      "reference": "Recent Projects",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Camera",
+      "id": "en.camera-2",
+      "reference": "Camera",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Studio",
+      "id": "en.studio-2",
+      "reference": "Studio",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Theme and the size of the editor's own interface.",
+      "id": "en.theme-and-the-size-of-the-editor-s-own-interface-2",
+      "reference": "Theme and the size of the editor's own interface.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Text Size",
+      "id": "en.text-size-2",
+      "reference": "Text Size",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Base editor text size in points.",
+      "id": "en.base-editor-text-size-in-points-2",
+      "reference": "Base editor text size in points.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Zoom",
+      "id": "en.zoom-2",
+      "reference": "Zoom",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Scales what the editor measures: button, row and tab heights.",
+      "id": "en.scales-what-the-editor-measures-button-row-and-t-2",
+      "reference": "Scales what the editor measures: button, row and tab heights.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Language",
+      "id": "en.language-2",
+      "reference": "Language",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "The language of the editor interface.",
+      "id": "en.the-language-of-the-editor-interface-2",
+      "reference": "The language of the editor interface.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Move Speed",
+      "id": "en.move-speed-2",
+      "reference": "Move Speed",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Metres per second with WASD. Holding Shift is four times this.",
+      "id": "en.metres-per-second-with-wasd-holding-shift-is-fou-2",
+      "reference": "Metres per second with WASD. Holding Shift is four times this.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Look Sensitivity",
+      "id": "en.look-sensitivity-2",
+      "reference": "Look Sensitivity",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Radians the view turns per pixel of pointer travel.",
+      "id": "en.radians-the-view-turns-per-pixel-of-pointer-trav-2",
+      "reference": "Radians the view turns per pixel of pointer travel.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Zoom Fraction",
+      "id": "en.zoom-fraction-2",
+      "reference": "Zoom Fraction",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Fraction of the move speed one scroll notch travels.",
+      "id": "en.fraction-of-the-move-speed-one-scroll-notch-trav-2",
+      "reference": "Fraction of the move speed one scroll notch travels.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Show file extensions",
+      "id": "en.show-file-extensions-2",
+      "reference": "Show file extensions",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Display extensions in the asset tree.",
+      "id": "en.display-extensions-in-the-asset-tree-2",
+      "reference": "Display extensions in the asset tree.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Auto-Expand Components",
+      "id": "en.auto-expand-components-2",
+      "reference": "Auto-Expand Components",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Start a newly selected node's components open.",
+      "id": "en.start-a-newly-selected-node-s-components-open-2",
+      "reference": "Start a newly selected node's components open.",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "text",
+      "id": "en.text",
+      "reference": "text",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "New Project",
+      "id": "en.new-project-3",
+      "reference": "New Project",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Create",
+      "id": "en.create",
+      "reference": "Create",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Open Project",
+      "id": "en.open-project",
+      "reference": "Open Project",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Open",
+      "id": "en.open-3",
+      "reference": "Open",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Copy Line",
+      "id": "en.copy-line",
+      "reference": "Copy Line",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Copy All",
+      "id": "en.copy-all",
+      "reference": "Copy All",
+      "values": {}
+    },
+    {
+      "locale": "en",
+      "message": "Information",
+      "id": "en.information",
+      "reference": "Information",
+      "values": {}
+    }
+  ]
+}

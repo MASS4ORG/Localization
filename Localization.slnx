@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="Localization/Localization.csproj" />
+  <Project Path="Localization.Abstractions/Localization.Abstractions.csproj" />
+  <Project Path="Localization.Data.Locales/Localization.Data.Locales.csproj" />
+  <Project Path="Localization.Generator/Localization.Generator.csproj" />
+  <Project Path="Localization.Tests/Localization.Tests.csproj" />
+  <Folder Name="/Benchmark/">
+    <Project Path="Benchmark/Localization.Benchmarks/Localization.Benchmarks.csproj" />
+    <Project Path="Benchmark/Localization.Comparison/Localization.Comparison.csproj" />
+    <Project Path="Benchmark/Localization.Comparison.Tests/Localization.Comparison.Tests.csproj" />
+    <Project Path="Benchmark/Localization.Comparison/Harness/Localization.Comparison.Harness.csproj" />
+    <Project Path="Benchmark/Localization.Comparison/Contenders/Candidate.Localization/Candidate.Localization.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>MASS4.Localization.Comparison.Legacy</AssemblyName></PropertyGroup>
+  <ItemGroup><Using Include="MASS4.Attributes" /><Using Include="System.Globalization" /><Using Include="System.Text" /></ItemGroup>
+</Project>

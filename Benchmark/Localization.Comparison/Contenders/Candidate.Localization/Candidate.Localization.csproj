@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <ItemGroup>
+        <ProjectReference Include="../../../../Localization/Localization.csproj"/>
+        <ProjectReference Include="../../../../Localization.Data.Locales/Localization.Data.Locales.csproj"/>
+    </ItemGroup>
+</Project>

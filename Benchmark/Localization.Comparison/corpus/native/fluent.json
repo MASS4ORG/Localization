@@ -1,0 +1,222 @@
+{
+  "cases": {
+    "en.plural.one": {
+      "pattern": "msg = { $count ->\n    [one] { $count } file\n   *[other] { $count } files\n}"
+    },
+    "en.plural.other": {
+      "pattern": "msg = { $count ->\n    [one] { $count } file\n   *[other] { $count } files\n}"
+    },
+    "en.plural.zero": {
+      "pattern": "msg = { $count ->\n    [one] { $count } file\n   *[other] { $count } files\n}"
+    },
+    "en.plural.negative": {
+      "pattern": "msg = { $count ->\n    [one] { $count } file\n   *[other] { $count } files\n}"
+    },
+    "en.plural.grouping": {
+      "pattern": "msg = { $count ->\n    [one] { $count } file\n   *[other] { $count } files\n}"
+    },
+    "en.plural.visible-fraction": {
+      "pattern": "msg = { $count ->\n    [one] { $count } file\n   *[other] { $count } files\n}"
+    },
+    "en.plural.exact-zero": {
+      "pattern": "msg = { $count ->\n    [0] No files\n    [one] { $count } file\n   *[other] { $count } files\n}"
+    },
+    "en.plural.exact-ordering": {
+      "pattern": "msg = { $count ->\n    [11] eleven\n    [1] exactly one\n   *[other] { $count } items\n}"
+    },
+    "en.plural.no-space-before-brace": {
+      "pattern": "msg = { $count ->\n    [one] { $count } file\n   *[other] { $count } files\n}"
+    },
+    "en.plural.multiline": {
+      "pattern": "msg = { $count ->\n    [one] { $count } file\n   *[other] { $count } files\n}"
+    },
+    "en.plural.offset": null,
+    "en.plural.by-name.one": {
+      "pattern": "msg = { $n ->\n    [one] { $n } apple\n   *[other] { $n } apples\n}"
+    },
+    "en.plural.by-name.other": {
+      "pattern": "msg = { $n ->\n    [one] { $n } apple\n   *[other] { $n } apples\n}"
+    },
+    "en.plural.two-arguments": {
+      "pattern": "msg = { $a ->\n    [one] { $a } cat\n   *[other] { $a } cats\n} and { $b ->\n    [one] { $b } dog\n   *[other] { $b } dogs\n}"
+    },
+    "en.plural.two-arguments-with-count": {
+      "pattern": "msg = { $a ->\n    [one] { $a } cat\n   *[other] { $a } cats\n} and { $b ->\n    [one] { $b } dog\n   *[other] { $b } dogs\n}"
+    },
+    "en.hash.outside-plural": {
+      "pattern": "msg = Item #{ $index }: { $count ->\n    [one] { $count } vote\n   *[other] { $count } votes\n}"
+    },
+    "en.hash.literal-with-count": {
+      "pattern": "msg = Rank #1"
+    },
+    "en.hash.literal-without-count": {
+      "pattern": "msg = Rank #1"
+    },
+    "en.hash.inside-select": {
+      "pattern": "msg = { $kind ->\n   *[other] # items\n}"
+    },
+    "en.count.implicit": {
+      "pattern": "msg = { $count } files"
+    },
+    "en.count.dropped-by-values": {
+      "pattern": "msg = { $count } files"
+    },
+    "ar.plural.zero": {
+      "pattern": "msg = { $count ->\n    [zero] لا ملفات\n    [one] ملف واحد\n    [two] ملفان\n    [few] بضعة ملفات\n    [many] ملفات كثيرة\n   *[other] ملفات\n}"
+    },
+    "ar.plural.one": {
+      "pattern": "msg = { $count ->\n    [zero] لا ملفات\n    [one] ملف واحد\n    [two] ملفان\n    [few] بضعة ملفات\n    [many] ملفات كثيرة\n   *[other] ملفات\n}"
+    },
+    "ar.plural.two": {
+      "pattern": "msg = { $count ->\n    [zero] لا ملفات\n    [one] ملف واحد\n    [two] ملفان\n    [few] بضعة ملفات\n    [many] ملفات كثيرة\n   *[other] ملفات\n}"
+    },
+    "ar.plural.few": {
+      "pattern": "msg = { $count ->\n    [zero] لا ملفات\n    [one] ملف واحد\n    [two] ملفان\n    [few] بضعة ملفات\n    [many] ملفات كثيرة\n   *[other] ملفات\n}"
+    },
+    "ar.plural.many": {
+      "pattern": "msg = { $count ->\n    [zero] لا ملفات\n    [one] ملف واحد\n    [two] ملفان\n    [few] بضعة ملفات\n    [many] ملفات كثيرة\n   *[other] ملفات\n}"
+    },
+    "ar.plural.other": {
+      "pattern": "msg = { $count ->\n    [zero] لا ملفات\n    [one] ملف واحد\n    [two] ملفان\n    [few] بضعة ملفات\n    [many] ملفات كثيرة\n   *[other] ملفات\n}"
+    },
+    "pl.plural.one": {
+      "pattern": "msg = { $count ->\n    [one] { $count } plik\n    [few] { $count } pliki\n    [many] { $count } plików\n   *[other] { $count } pliku\n}"
+    },
+    "pl.plural.few": {
+      "pattern": "msg = { $count ->\n    [one] { $count } plik\n    [few] { $count } pliki\n    [many] { $count } plików\n   *[other] { $count } pliku\n}"
+    },
+    "pl.plural.many": {
+      "pattern": "msg = { $count ->\n    [one] { $count } plik\n    [few] { $count } pliki\n    [many] { $count } plików\n   *[other] { $count } pliku\n}"
+    },
+    "pl.plural.teen": {
+      "pattern": "msg = { $count ->\n    [one] { $count } plik\n    [few] { $count } pliki\n    [many] { $count } plików\n   *[other] { $count } pliku\n}"
+    },
+    "pl.plural.fraction": {
+      "pattern": "msg = { $count ->\n    [one] { $count } plik\n    [few] { $count } pliki\n    [many] { $count } plików\n   *[other] { $count } pliku\n}"
+    },
+    "ru.plural.one": {
+      "pattern": "msg = { $count ->\n    [one] { $count } файл\n    [few] { $count } файла\n    [many] { $count } файлов\n   *[other] { $count } файла\n}"
+    },
+    "ru.plural.few": {
+      "pattern": "msg = { $count ->\n    [one] { $count } файл\n    [few] { $count } файла\n    [many] { $count } файлов\n   *[other] { $count } файла\n}"
+    },
+    "ru.plural.many": {
+      "pattern": "msg = { $count ->\n    [one] { $count } файл\n    [few] { $count } файла\n    [many] { $count } файлов\n   *[other] { $count } файла\n}"
+    },
+    "ru.plural.fraction": {
+      "pattern": "msg = { $count ->\n    [one] { $count } файл\n    [few] { $count } файла\n    [many] { $count } файлов\n   *[other] { $count } файла\n}"
+    },
+    "ja.plural.other-only": {
+      "pattern": "msg = { $count ->\n   *[other] { $count }個のファイル\n}"
+    },
+    "ja.plural.english-shaped": {
+      "pattern": "msg = { $count ->\n    [one] { $count } file\n   *[other] { $count } files\n}"
+    },
+    "pt-BR.plural.zero": {
+      "pattern": "msg = { $count ->\n    [one] { $count } arquivo\n   *[other] { $count } arquivos\n}"
+    },
+    "pt-PT.plural.zero": {
+      "pattern": "msg = { $count ->\n    [one] { $count } arquivo\n   *[other] { $count } arquivos\n}"
+    },
+    "pt-BR.plural.fraction": {
+      "pattern": "msg = { $count ->\n    [one] { $count } arquivo\n   *[other] { $count } arquivos\n}"
+    },
+    "pt-PT.plural.fraction": {
+      "pattern": "msg = { $count ->\n    [one] { $count } arquivo\n   *[other] { $count } arquivos\n}"
+    },
+    "pt-BR.plural.million": {
+      "pattern": "msg = { $count ->\n    [one] { $count } arquivo\n   *[other] { $count } arquivos\n}"
+    },
+    "fr.plural.million": {
+      "pattern": "msg = { $count ->\n    [one] { $count } fichier\n    [many] { $count } de fichiers\n   *[other] { $count } fichiers\n}"
+    },
+    "fr.plural.fraction": {
+      "pattern": "msg = { $count ->\n    [one] { $count } fichier\n    [many] { $count } de fichiers\n   *[other] { $count } fichiers\n}"
+    },
+    "en.select.female": {
+      "pattern": "msg = { $gender ->\n    [female] She\n    [male] He\n   *[other] They\n} liked your post."
+    },
+    "en.select.unknown": {
+      "pattern": "msg = { $gender ->\n    [female] She\n    [male] He\n   *[other] They\n} liked your post."
+    },
+    "en.select.missing": {
+      "pattern": "msg = { $gender ->\n    [female] She\n    [male] He\n   *[other] They\n} liked your post."
+    },
+    "en.select.non-gender": {
+      "pattern": "msg = { $platform ->\n    [windows] Press Ctrl\n    [macos] Press ⌘\n   *[other] Press Ctrl\n}"
+    },
+    "en.select.suffix-collision": {
+      "pattern": "msg = { $who ->\n    [someone] Someone\n    [one] One\n   *[other] Other\n}"
+    },
+    "en.nested.gender-plural-interpolation": {
+      "pattern": "msg = { $gender ->\n    [female] { $name } sent you { $count ->\n        [one] a message\n       *[other] { $count } messages\n    }\n    [male] { $name } sent you { $count ->\n        [one] a message\n       *[other] { $count } messages\n    }\n   *[other] { $name } sent you { $count ->\n        [one] a message\n       *[other] { $count } messages\n    }\n}"
+    },
+    "pl.nested.gender-plural-interpolation": {
+      "pattern": "msg = { $gender ->\n    [female] { $name } wysłała { $count ->\n        [one] { $count } wiadomość\n        [few] { $count } wiadomości\n        [many] { $count } wiadomości\n       *[other] { $count } wiadomości\n    }\n   *[other] { $name } wysłał { $count ->\n        [one] { $count } wiadomość\n        [few] { $count } wiadomości\n        [many] { $count } wiadomości\n       *[other] { $count } wiadomości\n    }\n}"
+    },
+    "pt-BR.nested.gender-plural-interpolation": {
+      "pattern": "msg = { $gender ->\n    [female] { $name } enviou { $count ->\n        [one] { $count } mensagem\n       *[other] { $count } mensagens\n    }\n   *[other] { $name } enviou { $count ->\n        [one] { $count } mensagem\n       *[other] { $count } mensagens\n    }\n}"
+    },
+    "en.nested.select-in-plural": {
+      "pattern": "msg = { $count ->\n    [one] { $gender ->\n        [female] her file\n       *[other] their file\n    }\n   *[other] { $gender ->\n        [female] her # files\n       *[other] their # files\n    }\n}"
+    },
+    "en.escape.doubled-apostrophe": {
+      "pattern": "msg = It's { $count ->\n    [one] { $count } file\n   *[other] { $count } files\n}"
+    },
+    "en.escape.quoted-braces": {
+      "pattern": "msg = Use {\"{\"}name{\"}\"} literally"
+    },
+    "en.escape.lone-apostrophe": {
+      "pattern": "msg = Don't Save"
+    },
+    "en.malformed.unclosed": {
+      "pattern": "msg = Set { $x"
+    },
+    "en.malformed.empty-argument": {
+      "pattern": "msg = Value: { }"
+    },
+    "en.malformed.keyword-case": null,
+    "en.simple.missing": {
+      "pattern": "msg = { $name } joined"
+    },
+    "en.simple.positional-missing": {
+      "pattern": "msg = { $p0 } joined"
+    },
+    "en.simple.decimal-thread-culture": {
+      "pattern": "msg = { $amount } coins"
+    },
+    "pt-BR.simple.decimal-invariant-thread": {
+      "pattern": "msg = { $amount } moedas"
+    },
+    "en.simple.double": {
+      "pattern": "msg = Ratio { $ratio }"
+    },
+    "en.simple.boolean": {
+      "pattern": "msg = Enabled: { $flag }"
+    },
+    "en.number.argument": {
+      "pattern": "msg = { NUMBER($amount) } points"
+    },
+    "pt-BR.number.argument": {
+      "pattern": "msg = { NUMBER($amount) } pontos"
+    },
+    "en.date.short": {
+      "pattern": "msg = Saved { DATETIME($when, dateStyle: \"short\") }"
+    },
+    "en.selectordinal": {
+      "pattern": "msg = { NUMBER($n, type: \"ordinal\") ->\n    [one] { $n }st\n    [two] { $n }nd\n    [few] { $n }rd\n   *[other] { $n }th\n} place"
+    },
+    "en.selectordinal.teen": {
+      "pattern": "msg = { NUMBER($n, type: \"ordinal\") ->\n    [one] { $n }st\n    [two] { $n }nd\n    [few] { $n }rd\n   *[other] { $n }th\n} place"
+    },
+    "ar.rtl.latin-name": {
+      "pattern": "msg = { $name } أرسل رسالة"
+    },
+    "en.rtl.arabic-name": {
+      "pattern": "msg = { $name } sent you a file"
+    },
+    "he.rtl.number": {
+      "pattern": "msg = { $count ->\n    [one] קובץ אחד\n    [two] שני קבצים\n   *[other] { $count } קבצים\n}"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <AssemblyName>MASS4.Localization.Tests</AssemblyName>
+        <RootNamespace>MASS4.Localization.Tests</RootNamespace>
+        <IsTestProject>true</IsTestProject>
+        <IsPackable>false</IsPackable>
+        <SignAssembly>true</SignAssembly>
+        <AssemblyOriginatorKeyFile>MessageFormat.snk</AssemblyOriginatorKeyFile>
+        <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+        <TestingPlatformDotnetTestSupport>true</TestingPlatformDotnetTestSupport>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="xunit.v3" Version="4.0.4" />
+        <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0"/>
+        <ProjectReference Include="../Localization/Localization.csproj"/>
+        <ProjectReference Include="../Localization.Data.Locales/Localization.Data.Locales.csproj"/>
+        <ProjectReference Include="../Localization.Generator/Localization.Generator.csproj"/>
+        <Content Include="corpus/**/*.json" CopyToOutputDirectory="PreserveNewest"/>
+        <Content Include="../Localization.Generator/data/*.xml" Link="cldr/%(Filename)%(Extension)"
+                 CopyToOutputDirectory="PreserveNewest"/>
+        <Using Include="Xunit"/>
+    </ItemGroup>
+</Project>

@@ -1,0 +1,8629 @@
+{
+  "cases": [
+    {
+      "locale": "en",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.en.0",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.en.1",
+      "reference": "one"
+    },
+    {
+      "locale": "en",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.en.2",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.en.3",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.en.4",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.en.5",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.en.6",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.en.7",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.en.10",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.en.11",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.en.12",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.en.13",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.en.14",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.en.19",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.en.20",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.en.21",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.en.22",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.en.23",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.en.25",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.en.100",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.en.101",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.en.102",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.en.103",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.en.111",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.en.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.en.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "en",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.en.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.en.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.en.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.en.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.en.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.en.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.en.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.en.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.de.0",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.de.1",
+      "reference": "one"
+    },
+    {
+      "locale": "de",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.de.2",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.de.3",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.de.4",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.de.5",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.de.6",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.de.7",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.de.10",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.de.11",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.de.12",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.de.13",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.de.14",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.de.19",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.de.20",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.de.21",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.de.22",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.de.23",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.de.25",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.de.100",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.de.101",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.de.102",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.de.103",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.de.111",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.de.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.de.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "de",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.de.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.de.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.de.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.de.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.de.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.de.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.de.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "de",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.de.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.es.0",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.es.1",
+      "reference": "one"
+    },
+    {
+      "locale": "es",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.es.2",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.es.3",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.es.4",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.es.5",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.es.6",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.es.7",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.es.10",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.es.11",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.es.12",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.es.13",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.es.14",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.es.19",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.es.20",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.es.21",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.es.22",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.es.23",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.es.25",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.es.100",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.es.101",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.es.102",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.es.103",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.es.111",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.es.1000000",
+      "reference": "many"
+    },
+    {
+      "locale": "es",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.es.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "es",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.es.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.es.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.es.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.es.1.0",
+      "reference": "one"
+    },
+    {
+      "locale": "es",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.es.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.es.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.es.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "es",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.es.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.it.0",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.it.1",
+      "reference": "one"
+    },
+    {
+      "locale": "it",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.it.2",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.it.3",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.it.4",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.it.5",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.it.6",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.it.7",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.it.10",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.it.11",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.it.12",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.it.13",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.it.14",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.it.19",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.it.20",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.it.21",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.it.22",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.it.23",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.it.25",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.it.100",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.it.101",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.it.102",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.it.103",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.it.111",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.it.1000000",
+      "reference": "many"
+    },
+    {
+      "locale": "it",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.it.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "it",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.it.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.it.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.it.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.it.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.it.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.it.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.it.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.it.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.nl.0",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.nl.1",
+      "reference": "one"
+    },
+    {
+      "locale": "nl",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.nl.2",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.nl.3",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.nl.4",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.nl.5",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.nl.6",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.nl.7",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.nl.10",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.nl.11",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.nl.12",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.nl.13",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.nl.14",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.nl.19",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.nl.20",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.nl.21",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.nl.22",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.nl.23",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.nl.25",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.nl.100",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.nl.101",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.nl.102",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.nl.103",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.nl.111",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.nl.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.nl.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "nl",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.nl.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.nl.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.nl.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.nl.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.nl.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.nl.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.nl.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "nl",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.nl.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.sv.0",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.sv.1",
+      "reference": "one"
+    },
+    {
+      "locale": "sv",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.sv.2",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.sv.3",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.sv.4",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.sv.5",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.sv.6",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.sv.7",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.sv.10",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.sv.11",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.sv.12",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.sv.13",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.sv.14",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.sv.19",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.sv.20",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.sv.21",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.sv.22",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.sv.23",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.sv.25",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.sv.100",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.sv.101",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.sv.102",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.sv.103",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.sv.111",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.sv.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.sv.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "sv",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.sv.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.sv.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.sv.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.sv.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.sv.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.sv.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.sv.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.sv.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.0",
+      "reference": "one"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.1",
+      "reference": "one"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.2",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.3",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.4",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.6",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.7",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.10",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.11",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.12",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.13",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.14",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.19",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.20",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.21",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.22",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.23",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.25",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.100",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.101",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.102",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.103",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.111",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.1000000",
+      "reference": "many"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.0.0",
+      "reference": "one"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.0.5",
+      "reference": "one"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.1.0",
+      "reference": "one"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.1.5",
+      "reference": "one"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.pt-BR.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.0",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.1",
+      "reference": "one"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.2",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.3",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.4",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.6",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.7",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.10",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.11",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.12",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.13",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.14",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.19",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.20",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.21",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.22",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.23",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.25",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.100",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.101",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.102",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.103",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.111",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.1000000",
+      "reference": "many"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-PT",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.pt-PT.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.fr.0",
+      "reference": "one"
+    },
+    {
+      "locale": "fr",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.fr.1",
+      "reference": "one"
+    },
+    {
+      "locale": "fr",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.fr.2",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.fr.3",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.fr.4",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.fr.5",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.fr.6",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.fr.7",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.fr.10",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.fr.11",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.fr.12",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.fr.13",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.fr.14",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.fr.19",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.fr.20",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.fr.21",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.fr.22",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.fr.23",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.fr.25",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.fr.100",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.fr.101",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.fr.102",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.fr.103",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.fr.111",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.fr.1000000",
+      "reference": "many"
+    },
+    {
+      "locale": "fr",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.fr.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "fr",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.fr.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.fr.0.0",
+      "reference": "one"
+    },
+    {
+      "locale": "fr",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.fr.0.5",
+      "reference": "one"
+    },
+    {
+      "locale": "fr",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.fr.1.0",
+      "reference": "one"
+    },
+    {
+      "locale": "fr",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.fr.1.5",
+      "reference": "one"
+    },
+    {
+      "locale": "fr",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.fr.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.fr.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.fr.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.ru.0",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.ru.1",
+      "reference": "one"
+    },
+    {
+      "locale": "ru",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.ru.2",
+      "reference": "few"
+    },
+    {
+      "locale": "ru",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.ru.3",
+      "reference": "few"
+    },
+    {
+      "locale": "ru",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.ru.4",
+      "reference": "few"
+    },
+    {
+      "locale": "ru",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.ru.5",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.ru.6",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.ru.7",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.ru.10",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.ru.11",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.ru.12",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.ru.13",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.ru.14",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.ru.19",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.ru.20",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.ru.21",
+      "reference": "one"
+    },
+    {
+      "locale": "ru",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.ru.22",
+      "reference": "few"
+    },
+    {
+      "locale": "ru",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.ru.23",
+      "reference": "few"
+    },
+    {
+      "locale": "ru",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.ru.25",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.ru.100",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.ru.101",
+      "reference": "one"
+    },
+    {
+      "locale": "ru",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.ru.102",
+      "reference": "few"
+    },
+    {
+      "locale": "ru",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.ru.103",
+      "reference": "few"
+    },
+    {
+      "locale": "ru",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.ru.111",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.ru.1000000",
+      "reference": "many"
+    },
+    {
+      "locale": "ru",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.ru.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "ru",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.ru.-2",
+      "reference": "few"
+    },
+    {
+      "locale": "ru",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.ru.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.ru.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.ru.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.ru.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.ru.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.ru.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.ru.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "uk",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.uk.0",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.uk.1",
+      "reference": "one"
+    },
+    {
+      "locale": "uk",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.uk.2",
+      "reference": "few"
+    },
+    {
+      "locale": "uk",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.uk.3",
+      "reference": "few"
+    },
+    {
+      "locale": "uk",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.uk.4",
+      "reference": "few"
+    },
+    {
+      "locale": "uk",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.uk.5",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.uk.6",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.uk.7",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.uk.10",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.uk.11",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.uk.12",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.uk.13",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.uk.14",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.uk.19",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.uk.20",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.uk.21",
+      "reference": "one"
+    },
+    {
+      "locale": "uk",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.uk.22",
+      "reference": "few"
+    },
+    {
+      "locale": "uk",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.uk.23",
+      "reference": "few"
+    },
+    {
+      "locale": "uk",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.uk.25",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.uk.100",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.uk.101",
+      "reference": "one"
+    },
+    {
+      "locale": "uk",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.uk.102",
+      "reference": "few"
+    },
+    {
+      "locale": "uk",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.uk.103",
+      "reference": "few"
+    },
+    {
+      "locale": "uk",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.uk.111",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.uk.1000000",
+      "reference": "many"
+    },
+    {
+      "locale": "uk",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.uk.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "uk",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.uk.-2",
+      "reference": "few"
+    },
+    {
+      "locale": "uk",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.uk.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "uk",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.uk.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "uk",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.uk.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "uk",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.uk.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "uk",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.uk.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "uk",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.uk.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "uk",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.uk.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "be",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.be.0",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.be.1",
+      "reference": "one"
+    },
+    {
+      "locale": "be",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.be.2",
+      "reference": "few"
+    },
+    {
+      "locale": "be",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.be.3",
+      "reference": "few"
+    },
+    {
+      "locale": "be",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.be.4",
+      "reference": "few"
+    },
+    {
+      "locale": "be",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.be.5",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.be.6",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.be.7",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.be.10",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.be.11",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.be.12",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.be.13",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.be.14",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.be.19",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.be.20",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.be.21",
+      "reference": "one"
+    },
+    {
+      "locale": "be",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.be.22",
+      "reference": "few"
+    },
+    {
+      "locale": "be",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.be.23",
+      "reference": "few"
+    },
+    {
+      "locale": "be",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.be.25",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.be.100",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.be.101",
+      "reference": "one"
+    },
+    {
+      "locale": "be",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.be.102",
+      "reference": "few"
+    },
+    {
+      "locale": "be",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.be.103",
+      "reference": "few"
+    },
+    {
+      "locale": "be",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.be.111",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.be.1000000",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.be.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "be",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.be.-2",
+      "reference": "few"
+    },
+    {
+      "locale": "be",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.be.0.0",
+      "reference": "many"
+    },
+    {
+      "locale": "be",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.be.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "be",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.be.1.0",
+      "reference": "one"
+    },
+    {
+      "locale": "be",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.be.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "be",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.be.2.0",
+      "reference": "few"
+    },
+    {
+      "locale": "be",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.be.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "be",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.be.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pl",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.pl.0",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.pl.1",
+      "reference": "one"
+    },
+    {
+      "locale": "pl",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.pl.2",
+      "reference": "few"
+    },
+    {
+      "locale": "pl",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.pl.3",
+      "reference": "few"
+    },
+    {
+      "locale": "pl",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.pl.4",
+      "reference": "few"
+    },
+    {
+      "locale": "pl",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.pl.5",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.pl.6",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.pl.7",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.pl.10",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.pl.11",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.pl.12",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.pl.13",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.pl.14",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.pl.19",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.pl.20",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.pl.21",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.pl.22",
+      "reference": "few"
+    },
+    {
+      "locale": "pl",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.pl.23",
+      "reference": "few"
+    },
+    {
+      "locale": "pl",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.pl.25",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.pl.100",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.pl.101",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.pl.102",
+      "reference": "few"
+    },
+    {
+      "locale": "pl",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.pl.103",
+      "reference": "few"
+    },
+    {
+      "locale": "pl",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.pl.111",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.pl.1000000",
+      "reference": "many"
+    },
+    {
+      "locale": "pl",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.pl.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "pl",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.pl.-2",
+      "reference": "few"
+    },
+    {
+      "locale": "pl",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.pl.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "pl",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.pl.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pl",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.pl.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "pl",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.pl.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pl",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.pl.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "pl",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.pl.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pl",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.pl.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.cs.0",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.cs.1",
+      "reference": "one"
+    },
+    {
+      "locale": "cs",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.cs.2",
+      "reference": "few"
+    },
+    {
+      "locale": "cs",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.cs.3",
+      "reference": "few"
+    },
+    {
+      "locale": "cs",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.cs.4",
+      "reference": "few"
+    },
+    {
+      "locale": "cs",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.cs.5",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.cs.6",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.cs.7",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.cs.10",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.cs.11",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.cs.12",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.cs.13",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.cs.14",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.cs.19",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.cs.20",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.cs.21",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.cs.22",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.cs.23",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.cs.25",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.cs.100",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.cs.101",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.cs.102",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.cs.103",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.cs.111",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.cs.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "cs",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.cs.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "cs",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.cs.-2",
+      "reference": "few"
+    },
+    {
+      "locale": "cs",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.cs.0.0",
+      "reference": "many"
+    },
+    {
+      "locale": "cs",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.cs.0.5",
+      "reference": "many"
+    },
+    {
+      "locale": "cs",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.cs.1.0",
+      "reference": "many"
+    },
+    {
+      "locale": "cs",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.cs.1.5",
+      "reference": "many"
+    },
+    {
+      "locale": "cs",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.cs.2.0",
+      "reference": "many"
+    },
+    {
+      "locale": "cs",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.cs.2.5",
+      "reference": "many"
+    },
+    {
+      "locale": "cs",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.cs.3.5",
+      "reference": "many"
+    },
+    {
+      "locale": "sk",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.sk.0",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.sk.1",
+      "reference": "one"
+    },
+    {
+      "locale": "sk",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.sk.2",
+      "reference": "few"
+    },
+    {
+      "locale": "sk",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.sk.3",
+      "reference": "few"
+    },
+    {
+      "locale": "sk",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.sk.4",
+      "reference": "few"
+    },
+    {
+      "locale": "sk",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.sk.5",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.sk.6",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.sk.7",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.sk.10",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.sk.11",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.sk.12",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.sk.13",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.sk.14",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.sk.19",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.sk.20",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.sk.21",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.sk.22",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.sk.23",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.sk.25",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.sk.100",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.sk.101",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.sk.102",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.sk.103",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.sk.111",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.sk.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "sk",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.sk.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "sk",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.sk.-2",
+      "reference": "few"
+    },
+    {
+      "locale": "sk",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.sk.0.0",
+      "reference": "many"
+    },
+    {
+      "locale": "sk",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.sk.0.5",
+      "reference": "many"
+    },
+    {
+      "locale": "sk",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.sk.1.0",
+      "reference": "many"
+    },
+    {
+      "locale": "sk",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.sk.1.5",
+      "reference": "many"
+    },
+    {
+      "locale": "sk",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.sk.2.0",
+      "reference": "many"
+    },
+    {
+      "locale": "sk",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.sk.2.5",
+      "reference": "many"
+    },
+    {
+      "locale": "sk",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.sk.3.5",
+      "reference": "many"
+    },
+    {
+      "locale": "ar",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.ar.0",
+      "reference": "zero"
+    },
+    {
+      "locale": "ar",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.ar.1",
+      "reference": "one"
+    },
+    {
+      "locale": "ar",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.ar.2",
+      "reference": "two"
+    },
+    {
+      "locale": "ar",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.ar.3",
+      "reference": "few"
+    },
+    {
+      "locale": "ar",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.ar.4",
+      "reference": "few"
+    },
+    {
+      "locale": "ar",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.ar.5",
+      "reference": "few"
+    },
+    {
+      "locale": "ar",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.ar.6",
+      "reference": "few"
+    },
+    {
+      "locale": "ar",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.ar.7",
+      "reference": "few"
+    },
+    {
+      "locale": "ar",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.ar.10",
+      "reference": "few"
+    },
+    {
+      "locale": "ar",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.ar.11",
+      "reference": "many"
+    },
+    {
+      "locale": "ar",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.ar.12",
+      "reference": "many"
+    },
+    {
+      "locale": "ar",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.ar.13",
+      "reference": "many"
+    },
+    {
+      "locale": "ar",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.ar.14",
+      "reference": "many"
+    },
+    {
+      "locale": "ar",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.ar.19",
+      "reference": "many"
+    },
+    {
+      "locale": "ar",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.ar.20",
+      "reference": "many"
+    },
+    {
+      "locale": "ar",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.ar.21",
+      "reference": "many"
+    },
+    {
+      "locale": "ar",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.ar.22",
+      "reference": "many"
+    },
+    {
+      "locale": "ar",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.ar.23",
+      "reference": "many"
+    },
+    {
+      "locale": "ar",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.ar.25",
+      "reference": "many"
+    },
+    {
+      "locale": "ar",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.ar.100",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.ar.101",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.ar.102",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.ar.103",
+      "reference": "few"
+    },
+    {
+      "locale": "ar",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.ar.111",
+      "reference": "many"
+    },
+    {
+      "locale": "ar",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.ar.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.ar.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "ar",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.ar.-2",
+      "reference": "two"
+    },
+    {
+      "locale": "ar",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.ar.0.0",
+      "reference": "zero"
+    },
+    {
+      "locale": "ar",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.ar.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.ar.1.0",
+      "reference": "one"
+    },
+    {
+      "locale": "ar",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.ar.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.ar.2.0",
+      "reference": "two"
+    },
+    {
+      "locale": "ar",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.ar.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.ar.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.he.0",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.he.1",
+      "reference": "one"
+    },
+    {
+      "locale": "he",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.he.2",
+      "reference": "two"
+    },
+    {
+      "locale": "he",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.he.3",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.he.4",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.he.5",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.he.6",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.he.7",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.he.10",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.he.11",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.he.12",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.he.13",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.he.14",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.he.19",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.he.20",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.he.21",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.he.22",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.he.23",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.he.25",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.he.100",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.he.101",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.he.102",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.he.103",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.he.111",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.he.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.he.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "he",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.he.-2",
+      "reference": "two"
+    },
+    {
+      "locale": "he",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.he.0.0",
+      "reference": "one"
+    },
+    {
+      "locale": "he",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.he.0.5",
+      "reference": "one"
+    },
+    {
+      "locale": "he",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.he.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.he.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.he.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.he.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "he",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.he.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.ja.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.ja.1",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.ja.2",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.ja.3",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.ja.4",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.ja.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.ja.6",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.ja.7",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.ja.10",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.ja.11",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.ja.12",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.ja.13",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.ja.14",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.ja.19",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.ja.20",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.ja.21",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.ja.22",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.ja.23",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.ja.25",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.ja.100",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.ja.101",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.ja.102",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.ja.103",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.ja.111",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.ja.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.ja.-1",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.ja.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.ja.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.ja.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.ja.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.ja.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.ja.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.ja.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.ja.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.zh.0",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.zh.1",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.zh.2",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.zh.3",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.zh.4",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.zh.5",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.zh.6",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.zh.7",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.zh.10",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.zh.11",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.zh.12",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.zh.13",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.zh.14",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.zh.19",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.zh.20",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.zh.21",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.zh.22",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.zh.23",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.zh.25",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.zh.100",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.zh.101",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.zh.102",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.zh.103",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.zh.111",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.zh.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.zh.-1",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.zh.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.zh.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.zh.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.zh.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.zh.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.zh.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.zh.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "zh",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.zh.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.ko.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.ko.1",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.ko.2",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.ko.3",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.ko.4",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.ko.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.ko.6",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.ko.7",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.ko.10",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.ko.11",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.ko.12",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.ko.13",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.ko.14",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.ko.19",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.ko.20",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.ko.21",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.ko.22",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.ko.23",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.ko.25",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.ko.100",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.ko.101",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.ko.102",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.ko.103",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.ko.111",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.ko.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.ko.-1",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.ko.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.ko.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.ko.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.ko.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.ko.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.ko.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.ko.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ko",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.ko.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.tr.0",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.tr.1",
+      "reference": "one"
+    },
+    {
+      "locale": "tr",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.tr.2",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.tr.3",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.tr.4",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.tr.5",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.tr.6",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.tr.7",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.tr.10",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.tr.11",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.tr.12",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.tr.13",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.tr.14",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.tr.19",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.tr.20",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.tr.21",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.tr.22",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.tr.23",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.tr.25",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.tr.100",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.tr.101",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.tr.102",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.tr.103",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.tr.111",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.tr.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.tr.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "tr",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.tr.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.tr.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.tr.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.tr.1.0",
+      "reference": "one"
+    },
+    {
+      "locale": "tr",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.tr.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.tr.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.tr.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "tr",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.tr.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.th.0",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.th.1",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.th.2",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.th.3",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.th.4",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.th.5",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.th.6",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.th.7",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.th.10",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.th.11",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.th.12",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.th.13",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.th.14",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.th.19",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.th.20",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.th.21",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.th.22",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.th.23",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.th.25",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.th.100",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.th.101",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.th.102",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.th.103",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.th.111",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.th.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.th.-1",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.th.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.th.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.th.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.th.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.th.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.th.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.th.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "th",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.th.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.id.0",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.id.1",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.id.2",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.id.3",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.id.4",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.id.5",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.id.6",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.id.7",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.id.10",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.id.11",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.id.12",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.id.13",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.id.14",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.id.19",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.id.20",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.id.21",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.id.22",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.id.23",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.id.25",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.id.100",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.id.101",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.id.102",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.id.103",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.id.111",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.id.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.id.-1",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.id.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.id.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.id.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.id.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.id.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.id.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.id.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "id",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.id.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.vi.0",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.vi.1",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.vi.2",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.vi.3",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.vi.4",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.vi.5",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.vi.6",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.vi.7",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.vi.10",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.vi.11",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.vi.12",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.vi.13",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.vi.14",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.vi.19",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.vi.20",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.vi.21",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.vi.22",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.vi.23",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.vi.25",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.vi.100",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.vi.101",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.vi.102",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.vi.103",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.vi.111",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.vi.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.vi.-1",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.vi.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.vi.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.vi.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.vi.1.0",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.vi.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.vi.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.vi.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "vi",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.vi.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.cy.0",
+      "reference": "zero"
+    },
+    {
+      "locale": "cy",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.cy.1",
+      "reference": "one"
+    },
+    {
+      "locale": "cy",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.cy.2",
+      "reference": "two"
+    },
+    {
+      "locale": "cy",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.cy.3",
+      "reference": "few"
+    },
+    {
+      "locale": "cy",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.cy.4",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.cy.5",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.cy.6",
+      "reference": "many"
+    },
+    {
+      "locale": "cy",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.cy.7",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.cy.10",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.cy.11",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.cy.12",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.cy.13",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.cy.14",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.cy.19",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.cy.20",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.cy.21",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.cy.22",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.cy.23",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.cy.25",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.cy.100",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.cy.101",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.cy.102",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.cy.103",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.cy.111",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.cy.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.cy.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "cy",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.cy.-2",
+      "reference": "two"
+    },
+    {
+      "locale": "cy",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.cy.0.0",
+      "reference": "zero"
+    },
+    {
+      "locale": "cy",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.cy.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.cy.1.0",
+      "reference": "one"
+    },
+    {
+      "locale": "cy",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.cy.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.cy.2.0",
+      "reference": "two"
+    },
+    {
+      "locale": "cy",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.cy.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.cy.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.sl.0",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.sl.1",
+      "reference": "one"
+    },
+    {
+      "locale": "sl",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.sl.2",
+      "reference": "two"
+    },
+    {
+      "locale": "sl",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.sl.3",
+      "reference": "few"
+    },
+    {
+      "locale": "sl",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.sl.4",
+      "reference": "few"
+    },
+    {
+      "locale": "sl",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.sl.5",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.sl.6",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.sl.7",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.sl.10",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.sl.11",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.sl.12",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.sl.13",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.sl.14",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.sl.19",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.sl.20",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.sl.21",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.sl.22",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.sl.23",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.sl.25",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.sl.100",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.sl.101",
+      "reference": "one"
+    },
+    {
+      "locale": "sl",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.sl.102",
+      "reference": "two"
+    },
+    {
+      "locale": "sl",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.sl.103",
+      "reference": "few"
+    },
+    {
+      "locale": "sl",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.sl.111",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.sl.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "sl",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.sl.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "sl",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.sl.-2",
+      "reference": "two"
+    },
+    {
+      "locale": "sl",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.sl.0.0",
+      "reference": "few"
+    },
+    {
+      "locale": "sl",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.sl.0.5",
+      "reference": "few"
+    },
+    {
+      "locale": "sl",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.sl.1.0",
+      "reference": "few"
+    },
+    {
+      "locale": "sl",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.sl.1.5",
+      "reference": "few"
+    },
+    {
+      "locale": "sl",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.sl.2.0",
+      "reference": "few"
+    },
+    {
+      "locale": "sl",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.sl.2.5",
+      "reference": "few"
+    },
+    {
+      "locale": "sl",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.sl.3.5",
+      "reference": "few"
+    },
+    {
+      "locale": "lv",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.lv.0",
+      "reference": "zero"
+    },
+    {
+      "locale": "lv",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.lv.1",
+      "reference": "one"
+    },
+    {
+      "locale": "lv",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.lv.2",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.lv.3",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.lv.4",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.lv.5",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.lv.6",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.lv.7",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.lv.10",
+      "reference": "zero"
+    },
+    {
+      "locale": "lv",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.lv.11",
+      "reference": "zero"
+    },
+    {
+      "locale": "lv",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.lv.12",
+      "reference": "zero"
+    },
+    {
+      "locale": "lv",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.lv.13",
+      "reference": "zero"
+    },
+    {
+      "locale": "lv",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.lv.14",
+      "reference": "zero"
+    },
+    {
+      "locale": "lv",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.lv.19",
+      "reference": "zero"
+    },
+    {
+      "locale": "lv",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.lv.20",
+      "reference": "zero"
+    },
+    {
+      "locale": "lv",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.lv.21",
+      "reference": "one"
+    },
+    {
+      "locale": "lv",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.lv.22",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.lv.23",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.lv.25",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.lv.100",
+      "reference": "zero"
+    },
+    {
+      "locale": "lv",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.lv.101",
+      "reference": "one"
+    },
+    {
+      "locale": "lv",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.lv.102",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.lv.103",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.lv.111",
+      "reference": "zero"
+    },
+    {
+      "locale": "lv",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.lv.1000000",
+      "reference": "zero"
+    },
+    {
+      "locale": "lv",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.lv.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "lv",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.lv.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.lv.0.0",
+      "reference": "zero"
+    },
+    {
+      "locale": "lv",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.lv.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.lv.1.0",
+      "reference": "one"
+    },
+    {
+      "locale": "lv",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.lv.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.lv.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.lv.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "lv",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.lv.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.lt.0",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.lt.1",
+      "reference": "one"
+    },
+    {
+      "locale": "lt",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.lt.2",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.lt.3",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.lt.4",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.lt.5",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.lt.6",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.lt.7",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.lt.10",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.lt.11",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.lt.12",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.lt.13",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.lt.14",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.lt.19",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.lt.20",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.lt.21",
+      "reference": "one"
+    },
+    {
+      "locale": "lt",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.lt.22",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.lt.23",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.lt.25",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.lt.100",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.lt.101",
+      "reference": "one"
+    },
+    {
+      "locale": "lt",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.lt.102",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.lt.103",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.lt.111",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.lt.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.lt.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "lt",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.lt.-2",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.lt.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "lt",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.lt.0.5",
+      "reference": "many"
+    },
+    {
+      "locale": "lt",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.lt.1.0",
+      "reference": "one"
+    },
+    {
+      "locale": "lt",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.lt.1.5",
+      "reference": "many"
+    },
+    {
+      "locale": "lt",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.lt.2.0",
+      "reference": "few"
+    },
+    {
+      "locale": "lt",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.lt.2.5",
+      "reference": "many"
+    },
+    {
+      "locale": "lt",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.lt.3.5",
+      "reference": "many"
+    },
+    {
+      "locale": "ga",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.ga.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.ga.1",
+      "reference": "one"
+    },
+    {
+      "locale": "ga",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.ga.2",
+      "reference": "two"
+    },
+    {
+      "locale": "ga",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.ga.3",
+      "reference": "few"
+    },
+    {
+      "locale": "ga",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.ga.4",
+      "reference": "few"
+    },
+    {
+      "locale": "ga",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.ga.5",
+      "reference": "few"
+    },
+    {
+      "locale": "ga",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.ga.6",
+      "reference": "few"
+    },
+    {
+      "locale": "ga",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.ga.7",
+      "reference": "many"
+    },
+    {
+      "locale": "ga",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.ga.10",
+      "reference": "many"
+    },
+    {
+      "locale": "ga",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.ga.11",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.ga.12",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.ga.13",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.ga.14",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.ga.19",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.ga.20",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.ga.21",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.ga.22",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.ga.23",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.ga.25",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.ga.100",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.ga.101",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.ga.102",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.ga.103",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.ga.111",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.ga.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.ga.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "ga",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.ga.-2",
+      "reference": "two"
+    },
+    {
+      "locale": "ga",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.ga.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.ga.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.ga.1.0",
+      "reference": "one"
+    },
+    {
+      "locale": "ga",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.ga.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.ga.2.0",
+      "reference": "two"
+    },
+    {
+      "locale": "ga",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.ga.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ga",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.ga.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ro",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.ro.0",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.ro.1",
+      "reference": "one"
+    },
+    {
+      "locale": "ro",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.ro.2",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.ro.3",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.ro.4",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.ro.5",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.ro.6",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.ro.7",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.ro.10",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.ro.11",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.ro.12",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.ro.13",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.ro.14",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.ro.19",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.ro.20",
+      "reference": "other"
+    },
+    {
+      "locale": "ro",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.ro.21",
+      "reference": "other"
+    },
+    {
+      "locale": "ro",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.ro.22",
+      "reference": "other"
+    },
+    {
+      "locale": "ro",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.ro.23",
+      "reference": "other"
+    },
+    {
+      "locale": "ro",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.ro.25",
+      "reference": "other"
+    },
+    {
+      "locale": "ro",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.ro.100",
+      "reference": "other"
+    },
+    {
+      "locale": "ro",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.ro.101",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.ro.102",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.ro.103",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.ro.111",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.ro.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "ro",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.ro.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "ro",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.ro.-2",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.ro.0.0",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.ro.0.5",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.ro.1.0",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.ro.1.5",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.ro.2.0",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.ro.2.5",
+      "reference": "few"
+    },
+    {
+      "locale": "ro",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.ro.3.5",
+      "reference": "few"
+    },
+    {
+      "locale": "hi",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.hi.0",
+      "reference": "one"
+    },
+    {
+      "locale": "hi",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.hi.1",
+      "reference": "one"
+    },
+    {
+      "locale": "hi",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.hi.2",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.hi.3",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.hi.4",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.hi.5",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.hi.6",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.hi.7",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.hi.10",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.hi.11",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.hi.12",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.hi.13",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.hi.14",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.hi.19",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.hi.20",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.hi.21",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.hi.22",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.hi.23",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.hi.25",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.hi.100",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.hi.101",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.hi.102",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.hi.103",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.hi.111",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.hi.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.hi.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "hi",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.hi.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.hi.0.0",
+      "reference": "one"
+    },
+    {
+      "locale": "hi",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.hi.0.5",
+      "reference": "one"
+    },
+    {
+      "locale": "hi",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.hi.1.0",
+      "reference": "one"
+    },
+    {
+      "locale": "hi",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.hi.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.hi.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.hi.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "hi",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.hi.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "0",
+      "kind": "cardinal",
+      "id": "cardinal.is.0",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "1",
+      "kind": "cardinal",
+      "id": "cardinal.is.1",
+      "reference": "one"
+    },
+    {
+      "locale": "is",
+      "number": "2",
+      "kind": "cardinal",
+      "id": "cardinal.is.2",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "3",
+      "kind": "cardinal",
+      "id": "cardinal.is.3",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "4",
+      "kind": "cardinal",
+      "id": "cardinal.is.4",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "5",
+      "kind": "cardinal",
+      "id": "cardinal.is.5",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "6",
+      "kind": "cardinal",
+      "id": "cardinal.is.6",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "7",
+      "kind": "cardinal",
+      "id": "cardinal.is.7",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "10",
+      "kind": "cardinal",
+      "id": "cardinal.is.10",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "11",
+      "kind": "cardinal",
+      "id": "cardinal.is.11",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "12",
+      "kind": "cardinal",
+      "id": "cardinal.is.12",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "13",
+      "kind": "cardinal",
+      "id": "cardinal.is.13",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "14",
+      "kind": "cardinal",
+      "id": "cardinal.is.14",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "19",
+      "kind": "cardinal",
+      "id": "cardinal.is.19",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "20",
+      "kind": "cardinal",
+      "id": "cardinal.is.20",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "21",
+      "kind": "cardinal",
+      "id": "cardinal.is.21",
+      "reference": "one"
+    },
+    {
+      "locale": "is",
+      "number": "22",
+      "kind": "cardinal",
+      "id": "cardinal.is.22",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "23",
+      "kind": "cardinal",
+      "id": "cardinal.is.23",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "25",
+      "kind": "cardinal",
+      "id": "cardinal.is.25",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "100",
+      "kind": "cardinal",
+      "id": "cardinal.is.100",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "101",
+      "kind": "cardinal",
+      "id": "cardinal.is.101",
+      "reference": "one"
+    },
+    {
+      "locale": "is",
+      "number": "102",
+      "kind": "cardinal",
+      "id": "cardinal.is.102",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "103",
+      "kind": "cardinal",
+      "id": "cardinal.is.103",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "111",
+      "kind": "cardinal",
+      "id": "cardinal.is.111",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "1000000",
+      "kind": "cardinal",
+      "id": "cardinal.is.1000000",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "-1",
+      "kind": "cardinal",
+      "id": "cardinal.is.-1",
+      "reference": "one"
+    },
+    {
+      "locale": "is",
+      "number": "-2",
+      "kind": "cardinal",
+      "id": "cardinal.is.-2",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "0.0",
+      "kind": "cardinal",
+      "id": "cardinal.is.0.0",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "0.5",
+      "kind": "cardinal",
+      "id": "cardinal.is.0.5",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "1.0",
+      "kind": "cardinal",
+      "id": "cardinal.is.1.0",
+      "reference": "one"
+    },
+    {
+      "locale": "is",
+      "number": "1.5",
+      "kind": "cardinal",
+      "id": "cardinal.is.1.5",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "2.0",
+      "kind": "cardinal",
+      "id": "cardinal.is.2.0",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "2.5",
+      "kind": "cardinal",
+      "id": "cardinal.is.2.5",
+      "reference": "other"
+    },
+    {
+      "locale": "is",
+      "number": "3.5",
+      "kind": "cardinal",
+      "id": "cardinal.is.3.5",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "1",
+      "kind": "ordinal",
+      "id": "ordinal.en.1",
+      "reference": "one"
+    },
+    {
+      "locale": "en",
+      "number": "2",
+      "kind": "ordinal",
+      "id": "ordinal.en.2",
+      "reference": "two"
+    },
+    {
+      "locale": "en",
+      "number": "3",
+      "kind": "ordinal",
+      "id": "ordinal.en.3",
+      "reference": "few"
+    },
+    {
+      "locale": "en",
+      "number": "4",
+      "kind": "ordinal",
+      "id": "ordinal.en.4",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "5",
+      "kind": "ordinal",
+      "id": "ordinal.en.5",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "6",
+      "kind": "ordinal",
+      "id": "ordinal.en.6",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "8",
+      "kind": "ordinal",
+      "id": "ordinal.en.8",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "10",
+      "kind": "ordinal",
+      "id": "ordinal.en.10",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "11",
+      "kind": "ordinal",
+      "id": "ordinal.en.11",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "12",
+      "kind": "ordinal",
+      "id": "ordinal.en.12",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "13",
+      "kind": "ordinal",
+      "id": "ordinal.en.13",
+      "reference": "other"
+    },
+    {
+      "locale": "en",
+      "number": "21",
+      "kind": "ordinal",
+      "id": "ordinal.en.21",
+      "reference": "one"
+    },
+    {
+      "locale": "en",
+      "number": "22",
+      "kind": "ordinal",
+      "id": "ordinal.en.22",
+      "reference": "two"
+    },
+    {
+      "locale": "en",
+      "number": "23",
+      "kind": "ordinal",
+      "id": "ordinal.en.23",
+      "reference": "few"
+    },
+    {
+      "locale": "en",
+      "number": "101",
+      "kind": "ordinal",
+      "id": "ordinal.en.101",
+      "reference": "one"
+    },
+    {
+      "locale": "en",
+      "number": "111",
+      "kind": "ordinal",
+      "id": "ordinal.en.111",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "1",
+      "kind": "ordinal",
+      "id": "ordinal.fr.1",
+      "reference": "one"
+    },
+    {
+      "locale": "fr",
+      "number": "2",
+      "kind": "ordinal",
+      "id": "ordinal.fr.2",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "3",
+      "kind": "ordinal",
+      "id": "ordinal.fr.3",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "4",
+      "kind": "ordinal",
+      "id": "ordinal.fr.4",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "5",
+      "kind": "ordinal",
+      "id": "ordinal.fr.5",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "6",
+      "kind": "ordinal",
+      "id": "ordinal.fr.6",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "8",
+      "kind": "ordinal",
+      "id": "ordinal.fr.8",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "10",
+      "kind": "ordinal",
+      "id": "ordinal.fr.10",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "11",
+      "kind": "ordinal",
+      "id": "ordinal.fr.11",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "12",
+      "kind": "ordinal",
+      "id": "ordinal.fr.12",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "13",
+      "kind": "ordinal",
+      "id": "ordinal.fr.13",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "21",
+      "kind": "ordinal",
+      "id": "ordinal.fr.21",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "22",
+      "kind": "ordinal",
+      "id": "ordinal.fr.22",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "23",
+      "kind": "ordinal",
+      "id": "ordinal.fr.23",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "101",
+      "kind": "ordinal",
+      "id": "ordinal.fr.101",
+      "reference": "other"
+    },
+    {
+      "locale": "fr",
+      "number": "111",
+      "kind": "ordinal",
+      "id": "ordinal.fr.111",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "1",
+      "kind": "ordinal",
+      "id": "ordinal.it.1",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "2",
+      "kind": "ordinal",
+      "id": "ordinal.it.2",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "3",
+      "kind": "ordinal",
+      "id": "ordinal.it.3",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "4",
+      "kind": "ordinal",
+      "id": "ordinal.it.4",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "5",
+      "kind": "ordinal",
+      "id": "ordinal.it.5",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "6",
+      "kind": "ordinal",
+      "id": "ordinal.it.6",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "8",
+      "kind": "ordinal",
+      "id": "ordinal.it.8",
+      "reference": "many"
+    },
+    {
+      "locale": "it",
+      "number": "10",
+      "kind": "ordinal",
+      "id": "ordinal.it.10",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "11",
+      "kind": "ordinal",
+      "id": "ordinal.it.11",
+      "reference": "many"
+    },
+    {
+      "locale": "it",
+      "number": "12",
+      "kind": "ordinal",
+      "id": "ordinal.it.12",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "13",
+      "kind": "ordinal",
+      "id": "ordinal.it.13",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "21",
+      "kind": "ordinal",
+      "id": "ordinal.it.21",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "22",
+      "kind": "ordinal",
+      "id": "ordinal.it.22",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "23",
+      "kind": "ordinal",
+      "id": "ordinal.it.23",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "101",
+      "kind": "ordinal",
+      "id": "ordinal.it.101",
+      "reference": "other"
+    },
+    {
+      "locale": "it",
+      "number": "111",
+      "kind": "ordinal",
+      "id": "ordinal.it.111",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "1",
+      "kind": "ordinal",
+      "id": "ordinal.sv.1",
+      "reference": "one"
+    },
+    {
+      "locale": "sv",
+      "number": "2",
+      "kind": "ordinal",
+      "id": "ordinal.sv.2",
+      "reference": "one"
+    },
+    {
+      "locale": "sv",
+      "number": "3",
+      "kind": "ordinal",
+      "id": "ordinal.sv.3",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "4",
+      "kind": "ordinal",
+      "id": "ordinal.sv.4",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "5",
+      "kind": "ordinal",
+      "id": "ordinal.sv.5",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "6",
+      "kind": "ordinal",
+      "id": "ordinal.sv.6",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "8",
+      "kind": "ordinal",
+      "id": "ordinal.sv.8",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "10",
+      "kind": "ordinal",
+      "id": "ordinal.sv.10",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "11",
+      "kind": "ordinal",
+      "id": "ordinal.sv.11",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "12",
+      "kind": "ordinal",
+      "id": "ordinal.sv.12",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "13",
+      "kind": "ordinal",
+      "id": "ordinal.sv.13",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "21",
+      "kind": "ordinal",
+      "id": "ordinal.sv.21",
+      "reference": "one"
+    },
+    {
+      "locale": "sv",
+      "number": "22",
+      "kind": "ordinal",
+      "id": "ordinal.sv.22",
+      "reference": "one"
+    },
+    {
+      "locale": "sv",
+      "number": "23",
+      "kind": "ordinal",
+      "id": "ordinal.sv.23",
+      "reference": "other"
+    },
+    {
+      "locale": "sv",
+      "number": "101",
+      "kind": "ordinal",
+      "id": "ordinal.sv.101",
+      "reference": "one"
+    },
+    {
+      "locale": "sv",
+      "number": "111",
+      "kind": "ordinal",
+      "id": "ordinal.sv.111",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "1",
+      "kind": "ordinal",
+      "id": "ordinal.cy.1",
+      "reference": "one"
+    },
+    {
+      "locale": "cy",
+      "number": "2",
+      "kind": "ordinal",
+      "id": "ordinal.cy.2",
+      "reference": "two"
+    },
+    {
+      "locale": "cy",
+      "number": "3",
+      "kind": "ordinal",
+      "id": "ordinal.cy.3",
+      "reference": "few"
+    },
+    {
+      "locale": "cy",
+      "number": "4",
+      "kind": "ordinal",
+      "id": "ordinal.cy.4",
+      "reference": "few"
+    },
+    {
+      "locale": "cy",
+      "number": "5",
+      "kind": "ordinal",
+      "id": "ordinal.cy.5",
+      "reference": "many"
+    },
+    {
+      "locale": "cy",
+      "number": "6",
+      "kind": "ordinal",
+      "id": "ordinal.cy.6",
+      "reference": "many"
+    },
+    {
+      "locale": "cy",
+      "number": "8",
+      "kind": "ordinal",
+      "id": "ordinal.cy.8",
+      "reference": "zero"
+    },
+    {
+      "locale": "cy",
+      "number": "10",
+      "kind": "ordinal",
+      "id": "ordinal.cy.10",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "11",
+      "kind": "ordinal",
+      "id": "ordinal.cy.11",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "12",
+      "kind": "ordinal",
+      "id": "ordinal.cy.12",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "13",
+      "kind": "ordinal",
+      "id": "ordinal.cy.13",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "21",
+      "kind": "ordinal",
+      "id": "ordinal.cy.21",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "22",
+      "kind": "ordinal",
+      "id": "ordinal.cy.22",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "23",
+      "kind": "ordinal",
+      "id": "ordinal.cy.23",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "101",
+      "kind": "ordinal",
+      "id": "ordinal.cy.101",
+      "reference": "other"
+    },
+    {
+      "locale": "cy",
+      "number": "111",
+      "kind": "ordinal",
+      "id": "ordinal.cy.111",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "1",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.1",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "2",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.2",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "3",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.3",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "4",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.4",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "5",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.5",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "6",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.6",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "8",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.8",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "10",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.10",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "11",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.11",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "12",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.12",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "13",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.13",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "21",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.21",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "22",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.22",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "23",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.23",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "101",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.101",
+      "reference": "other"
+    },
+    {
+      "locale": "pt-BR",
+      "number": "111",
+      "kind": "ordinal",
+      "id": "ordinal.pt-BR.111",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "1",
+      "kind": "ordinal",
+      "id": "ordinal.ru.1",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "2",
+      "kind": "ordinal",
+      "id": "ordinal.ru.2",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "3",
+      "kind": "ordinal",
+      "id": "ordinal.ru.3",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "4",
+      "kind": "ordinal",
+      "id": "ordinal.ru.4",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "5",
+      "kind": "ordinal",
+      "id": "ordinal.ru.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "6",
+      "kind": "ordinal",
+      "id": "ordinal.ru.6",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "8",
+      "kind": "ordinal",
+      "id": "ordinal.ru.8",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "10",
+      "kind": "ordinal",
+      "id": "ordinal.ru.10",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "11",
+      "kind": "ordinal",
+      "id": "ordinal.ru.11",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "12",
+      "kind": "ordinal",
+      "id": "ordinal.ru.12",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "13",
+      "kind": "ordinal",
+      "id": "ordinal.ru.13",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "21",
+      "kind": "ordinal",
+      "id": "ordinal.ru.21",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "22",
+      "kind": "ordinal",
+      "id": "ordinal.ru.22",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "23",
+      "kind": "ordinal",
+      "id": "ordinal.ru.23",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "101",
+      "kind": "ordinal",
+      "id": "ordinal.ru.101",
+      "reference": "other"
+    },
+    {
+      "locale": "ru",
+      "number": "111",
+      "kind": "ordinal",
+      "id": "ordinal.ru.111",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "1",
+      "kind": "ordinal",
+      "id": "ordinal.ar.1",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "2",
+      "kind": "ordinal",
+      "id": "ordinal.ar.2",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "3",
+      "kind": "ordinal",
+      "id": "ordinal.ar.3",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "4",
+      "kind": "ordinal",
+      "id": "ordinal.ar.4",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "5",
+      "kind": "ordinal",
+      "id": "ordinal.ar.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "6",
+      "kind": "ordinal",
+      "id": "ordinal.ar.6",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "8",
+      "kind": "ordinal",
+      "id": "ordinal.ar.8",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "10",
+      "kind": "ordinal",
+      "id": "ordinal.ar.10",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "11",
+      "kind": "ordinal",
+      "id": "ordinal.ar.11",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "12",
+      "kind": "ordinal",
+      "id": "ordinal.ar.12",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "13",
+      "kind": "ordinal",
+      "id": "ordinal.ar.13",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "21",
+      "kind": "ordinal",
+      "id": "ordinal.ar.21",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "22",
+      "kind": "ordinal",
+      "id": "ordinal.ar.22",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "23",
+      "kind": "ordinal",
+      "id": "ordinal.ar.23",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "101",
+      "kind": "ordinal",
+      "id": "ordinal.ar.101",
+      "reference": "other"
+    },
+    {
+      "locale": "ar",
+      "number": "111",
+      "kind": "ordinal",
+      "id": "ordinal.ar.111",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "1",
+      "kind": "ordinal",
+      "id": "ordinal.ja.1",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "2",
+      "kind": "ordinal",
+      "id": "ordinal.ja.2",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "3",
+      "kind": "ordinal",
+      "id": "ordinal.ja.3",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "4",
+      "kind": "ordinal",
+      "id": "ordinal.ja.4",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "5",
+      "kind": "ordinal",
+      "id": "ordinal.ja.5",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "6",
+      "kind": "ordinal",
+      "id": "ordinal.ja.6",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "8",
+      "kind": "ordinal",
+      "id": "ordinal.ja.8",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "10",
+      "kind": "ordinal",
+      "id": "ordinal.ja.10",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "11",
+      "kind": "ordinal",
+      "id": "ordinal.ja.11",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "12",
+      "kind": "ordinal",
+      "id": "ordinal.ja.12",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "13",
+      "kind": "ordinal",
+      "id": "ordinal.ja.13",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "21",
+      "kind": "ordinal",
+      "id": "ordinal.ja.21",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "22",
+      "kind": "ordinal",
+      "id": "ordinal.ja.22",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "23",
+      "kind": "ordinal",
+      "id": "ordinal.ja.23",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "101",
+      "kind": "ordinal",
+      "id": "ordinal.ja.101",
+      "reference": "other"
+    },
+    {
+      "locale": "ja",
+      "number": "111",
+      "kind": "ordinal",
+      "id": "ordinal.ja.111",
+      "reference": "other"
+    }
+  ],
+  "referenceSource": "CLDR 48.1 release-48-1; independent textual rule interpreter tools/RegeneratePluralReferences.cs; cldr-manifest.json hashes"
+}

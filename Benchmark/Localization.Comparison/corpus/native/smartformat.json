@@ -1,0 +1,218 @@
+{
+  "cases": {
+    "en.plural.one": {
+      "pattern": "{count:plural:{} file|{} files}"
+    },
+    "en.plural.other": {
+      "pattern": "{count:plural:{} file|{} files}"
+    },
+    "en.plural.zero": {
+      "pattern": "{count:plural:{} file|{} files}"
+    },
+    "en.plural.negative": {
+      "pattern": "{count:plural:{} file|{} files}"
+    },
+    "en.plural.grouping": {
+      "pattern": "{count:plural:{} file|{} files}"
+    },
+    "en.plural.visible-fraction": {
+      "pattern": "{count:plural:{} file|{} files}"
+    },
+    "en.plural.exact-zero": {
+      "pattern": "{count:choose(0):No files|{:plural:{} file|{} files}}"
+    },
+    "en.plural.exact-ordering": {
+      "pattern": "{count:choose(11|1):eleven|exactly one|{} items}"
+    },
+    "en.plural.no-space-before-brace": {
+      "pattern": "{count:plural:{} file|{} files}"
+    },
+    "en.plural.multiline": {
+      "pattern": "{count:plural:{} file|{} files}"
+    },
+    "en.plural.offset": null,
+    "en.plural.by-name.one": {
+      "pattern": "{n:plural:{} apple|{} apples}"
+    },
+    "en.plural.by-name.other": {
+      "pattern": "{n:plural:{} apple|{} apples}"
+    },
+    "en.plural.two-arguments": {
+      "pattern": "{a:plural:{} cat|{} cats} and {b:plural:{} dog|{} dogs}"
+    },
+    "en.plural.two-arguments-with-count": {
+      "pattern": "{a:plural:{} cat|{} cats} and {b:plural:{} dog|{} dogs}"
+    },
+    "en.hash.outside-plural": {
+      "pattern": "Item #{index}: {count:plural:{} vote|{} votes}"
+    },
+    "en.hash.literal-with-count": {
+      "pattern": "Rank #1"
+    },
+    "en.hash.literal-without-count": {
+      "pattern": "Rank #1"
+    },
+    "en.hash.inside-select": {
+      "pattern": "# items"
+    },
+    "en.count.implicit": {
+      "pattern": "{count} files"
+    },
+    "en.count.dropped-by-values": {
+      "pattern": "{count} files"
+    },
+    "ar.plural.zero": {
+      "pattern": "{count:plural:لا ملفات|ملف واحد|ملفان|بضعة ملفات|ملفات كثيرة|ملفات}"
+    },
+    "ar.plural.one": {
+      "pattern": "{count:plural:لا ملفات|ملف واحد|ملفان|بضعة ملفات|ملفات كثيرة|ملفات}"
+    },
+    "ar.plural.two": {
+      "pattern": "{count:plural:لا ملفات|ملف واحد|ملفان|بضعة ملفات|ملفات كثيرة|ملفات}"
+    },
+    "ar.plural.few": {
+      "pattern": "{count:plural:لا ملفات|ملف واحد|ملفان|بضعة ملفات|ملفات كثيرة|ملفات}"
+    },
+    "ar.plural.many": {
+      "pattern": "{count:plural:لا ملفات|ملف واحد|ملفان|بضعة ملفات|ملفات كثيرة|ملفات}"
+    },
+    "ar.plural.other": {
+      "pattern": "{count:plural:لا ملفات|ملف واحد|ملفان|بضعة ملفات|ملفات كثيرة|ملفات}"
+    },
+    "pl.plural.one": {
+      "pattern": "{count:plural:{} plik|{} pliki|{} plików|{} pliku}"
+    },
+    "pl.plural.few": {
+      "pattern": "{count:plural:{} plik|{} pliki|{} plików|{} pliku}"
+    },
+    "pl.plural.many": {
+      "pattern": "{count:plural:{} plik|{} pliki|{} plików|{} pliku}"
+    },
+    "pl.plural.teen": {
+      "pattern": "{count:plural:{} plik|{} pliki|{} plików|{} pliku}"
+    },
+    "pl.plural.fraction": {
+      "pattern": "{count:plural:{} plik|{} pliki|{} plików|{} pliku}"
+    },
+    "ru.plural.one": {
+      "pattern": "{count:plural:{} файл|{} файла|{} файлов}"
+    },
+    "ru.plural.few": {
+      "pattern": "{count:plural:{} файл|{} файла|{} файлов}"
+    },
+    "ru.plural.many": {
+      "pattern": "{count:plural:{} файл|{} файла|{} файлов}"
+    },
+    "ru.plural.fraction": {
+      "pattern": "{count:plural:{} файл|{} файла|{} файлов}"
+    },
+    "ja.plural.other-only": {
+      "pattern": "{count:plural:{}個のファイル}"
+    },
+    "ja.plural.english-shaped": {
+      "pattern": "{count:plural:{} file|{} files}"
+    },
+    "pt-BR.plural.zero": {
+      "pattern": "{count:plural:{} arquivo|{} arquivos}"
+    },
+    "pt-PT.plural.zero": {
+      "pattern": "{count:plural:{} arquivo|{} arquivos}"
+    },
+    "pt-BR.plural.fraction": {
+      "pattern": "{count:plural:{} arquivo|{} arquivos}"
+    },
+    "pt-PT.plural.fraction": {
+      "pattern": "{count:plural:{} arquivo|{} arquivos}"
+    },
+    "pt-BR.plural.million": {
+      "pattern": "{count:plural:{} arquivo|{} arquivos}"
+    },
+    "fr.plural.million": {
+      "pattern": "{count:plural:{} fichier|{} fichiers}"
+    },
+    "fr.plural.fraction": {
+      "pattern": "{count:plural:{} fichier|{} fichiers}"
+    },
+    "en.select.female": {
+      "pattern": "{gender:choose(female|male):She|He|They} liked your post."
+    },
+    "en.select.unknown": {
+      "pattern": "{gender:choose(female|male):She|He|They} liked your post."
+    },
+    "en.select.missing": {
+      "pattern": "{gender:choose(female|male):She|He|They} liked your post."
+    },
+    "en.select.non-gender": {
+      "pattern": "{platform:choose(windows|macos):Press Ctrl|Press ⌘|Press Ctrl}"
+    },
+    "en.select.suffix-collision": {
+      "pattern": "{who:choose(someone|one):Someone|One|Other}"
+    },
+    "en.nested.gender-plural-interpolation": {
+      "pattern": "{gender:choose(female|male):{name} sent you {count:plural:a message|{} messages}|{name} sent you {count:plural:a message|{} messages}|{name} sent you {count:plural:a message|{} messages}}"
+    },
+    "pl.nested.gender-plural-interpolation": {
+      "pattern": "{gender:choose(female):{name} wysłała {count:plural:{} wiadomość|{} wiadomości|{} wiadomości|{} wiadomości}|{name} wysłał {count:plural:{} wiadomość|{} wiadomości|{} wiadomości|{} wiadomości}}"
+    },
+    "pt-BR.nested.gender-plural-interpolation": {
+      "pattern": "{gender:choose(female):{name} enviou {count:plural:{} mensagem|{} mensagens}|{name} enviou {count:plural:{} mensagem|{} mensagens}}"
+    },
+    "en.nested.select-in-plural": {
+      "pattern": "{count:plural:{gender:choose(female):her file|their file}|{gender:choose(female):her # files|their # files}}"
+    },
+    "en.escape.doubled-apostrophe": {
+      "pattern": "It's {count:plural:{} file|{} files}"
+    },
+    "en.escape.quoted-braces": {
+      "pattern": "Use \\{name\\} literally"
+    },
+    "en.escape.lone-apostrophe": {
+      "pattern": "Don't Save"
+    },
+    "en.malformed.unclosed": {
+      "pattern": "Set {x"
+    },
+    "en.malformed.empty-argument": {
+      "pattern": "Value: {}"
+    },
+    "en.malformed.keyword-case": null,
+    "en.simple.missing": {
+      "pattern": "{name} joined"
+    },
+    "en.simple.positional-missing": {
+      "pattern": "{0} joined"
+    },
+    "en.simple.decimal-thread-culture": {
+      "pattern": "{amount} coins"
+    },
+    "pt-BR.simple.decimal-invariant-thread": {
+      "pattern": "{amount} moedas"
+    },
+    "en.simple.double": {
+      "pattern": "Ratio {ratio}"
+    },
+    "en.simple.boolean": {
+      "pattern": "Enabled: {flag}"
+    },
+    "en.number.argument": {
+      "pattern": "{amount:#,##0.###} points"
+    },
+    "pt-BR.number.argument": {
+      "pattern": "{amount:#,##0.###} pontos"
+    },
+    "en.date.short": {
+      "pattern": "Saved {when:d}"
+    },
+    "en.selectordinal": null,
+    "en.selectordinal.teen": null,
+    "ar.rtl.latin-name": {
+      "pattern": "{name} أرسل رسالة"
+    },
+    "en.rtl.arabic-name": {
+      "pattern": "{name} sent you a file"
+    },
+    "he.rtl.number": {
+      "pattern": "{count:plural:קובץ אחד|{} קבצים}"
+    }
+  }
+}

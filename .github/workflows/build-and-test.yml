@@ -1,0 +1,51 @@
+name: Build and test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      CI: true
+      MSBUILDDISABLENODEREUSE: 1
+      DOTNET_CLI_USE_MSBUILD_SERVER: 0
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: |
+            10.0.x
+            11.0.x
+      - name: Verify pinned CLDR data and reference regeneration
+        shell: pwsh
+        run: |
+          dotnet run tools/RegeneratePluralReferences.cs
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          dotnet run tools/GenerateLocaleData.cs
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          git diff --exit-code -- cldr-manifest.json Localization.Data.Locales/locale-data.bin Localization.Tests/corpus
+      - name: Test with coverage
+        shell: pwsh
+        run: ./build.ps1 TestReport --configuration Release
+      - name: Pack NuGet packages
+        shell: pwsh
+        run: ./build.ps1 PackNuGet --configuration Release
+      - name: NativeAOT and full-trim checks
+        run: dotnet run tools/VerifyNativeAot.cs
+      - name: Retain native check results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: native-${{ matrix.os }}
+          path: .local/native/
+      - name: Retain NuGet packages
+        uses: actions/upload-artifact@v7
+        with:
+          name: nuget-packages-${{ matrix.os }}
+          path: artifacts/packages/*.nupkg
+          if-no-files-found: error

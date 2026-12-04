@@ -1,0 +1,19 @@
+<Solution>
+  <Project Path="Localization.Comparison.csproj" />
+  <Project Path="Harness/Localization.Comparison.Harness.csproj" />
+  <Project Path="Legacy/Localization.Comparison.Legacy.csproj" />
+  <Project Path="Contenders/Candidate.I18NextNet/Candidate.I18NextNet.csproj" />
+  <Project Path="Contenders/Candidate.I18NextNetPinned/Candidate.I18NextNetPinned.csproj" />
+  <Project Path="Contenders/Candidate.Icu4n/Candidate.Icu4n.csproj" />
+  <Project Path="Contenders/Candidate.Linguini/Candidate.Linguini.csproj" />
+  <Project Path="Contenders/Candidate.MessageFormatNet/Candidate.MessageFormatNet.csproj" />
+  <Project Path="Contenders/Candidate.Localization/Candidate.Localization.csproj" />
+  <Project Path="Contenders/Candidate.ProwlRosetta/Candidate.ProwlRosetta.csproj" />
+  <Project Path="Contenders/Candidate.RhMessageFormat/Candidate.RhMessageFormat.csproj" />
+  <Project Path="Contenders/Candidate.SmartFormat/Candidate.SmartFormat.csproj" />
+  <Project Path="Contenders/Candidate.Zero/Candidate.Zero.csproj" />
+  <Project Path="../../Localization/Localization.csproj" />
+  <Project Path="../../Localization.Abstractions/Localization.Abstractions.csproj" />
+  <Project Path="../../Localization.Data.Locales/Localization.Data.Locales.csproj" />
+  <Project Path="../../Localization.Generator/Localization.Generator.csproj" />
+</Solution>

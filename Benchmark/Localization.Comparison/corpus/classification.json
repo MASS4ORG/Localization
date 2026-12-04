@@ -1,0 +1,284 @@
+{
+  "en.plural.one": [
+    "plural"
+  ],
+  "en.plural.other": [
+    "plural"
+  ],
+  "en.plural.zero": [
+    "plural"
+  ],
+  "en.plural.negative": [
+    "plural"
+  ],
+  "en.plural.grouping": [
+    "plural",
+    "number"
+  ],
+  "en.plural.visible-fraction": [
+    "plural",
+    "ambiguous"
+  ],
+  "en.plural.exact-zero": [
+    "plural",
+    "exact"
+  ],
+  "en.plural.exact-ordering": [
+    "plural",
+    "exact"
+  ],
+  "en.plural.no-space-before-brace": [
+    "plural",
+    "syntax"
+  ],
+  "en.plural.multiline": [
+    "plural",
+    "syntax"
+  ],
+  "en.plural.offset": [
+    "plural",
+    "offset"
+  ],
+  "en.plural.by-name.one": [
+    "plural",
+    "named"
+  ],
+  "en.plural.by-name.other": [
+    "plural",
+    "named"
+  ],
+  "en.plural.two-arguments": [
+    "plural",
+    "named"
+  ],
+  "en.plural.two-arguments-with-count": [
+    "plural",
+    "named"
+  ],
+  "en.hash.outside-plural": [
+    "hash"
+  ],
+  "en.hash.literal-with-count": [
+    "hash"
+  ],
+  "en.hash.literal-without-count": [
+    "hash"
+  ],
+  "en.hash.inside-select": [
+    "hash",
+    "select"
+  ],
+  "en.count.implicit": [
+    "simple"
+  ],
+  "en.count.dropped-by-values": [
+    "simple"
+  ],
+  "ar.plural.zero": [
+    "plural",
+    "ar"
+  ],
+  "ar.plural.one": [
+    "plural",
+    "ar"
+  ],
+  "ar.plural.two": [
+    "plural",
+    "ar"
+  ],
+  "ar.plural.few": [
+    "plural",
+    "ar"
+  ],
+  "ar.plural.many": [
+    "plural",
+    "ar"
+  ],
+  "ar.plural.other": [
+    "plural",
+    "ar"
+  ],
+  "pl.plural.one": [
+    "plural",
+    "pl"
+  ],
+  "pl.plural.few": [
+    "plural",
+    "pl"
+  ],
+  "pl.plural.many": [
+    "plural",
+    "pl"
+  ],
+  "pl.plural.teen": [
+    "plural",
+    "pl"
+  ],
+  "pl.plural.fraction": [
+    "plural",
+    "pl",
+    "number"
+  ],
+  "ru.plural.one": [
+    "plural",
+    "ru"
+  ],
+  "ru.plural.few": [
+    "plural",
+    "ru"
+  ],
+  "ru.plural.many": [
+    "plural",
+    "ru"
+  ],
+  "ru.plural.fraction": [
+    "plural",
+    "ru",
+    "number"
+  ],
+  "ja.plural.other-only": [
+    "plural",
+    "ja"
+  ],
+  "ja.plural.english-shaped": [
+    "plural",
+    "ja"
+  ],
+  "pt-BR.plural.zero": [
+    "plural",
+    "pt"
+  ],
+  "pt-PT.plural.zero": [
+    "plural",
+    "pt"
+  ],
+  "pt-BR.plural.fraction": [
+    "plural",
+    "pt",
+    "number"
+  ],
+  "pt-PT.plural.fraction": [
+    "plural",
+    "pt",
+    "number"
+  ],
+  "pt-BR.plural.million": [
+    "plural",
+    "pt",
+    "number"
+  ],
+  "fr.plural.million": [
+    "plural",
+    "fr",
+    "number"
+  ],
+  "fr.plural.fraction": [
+    "plural",
+    "fr",
+    "number"
+  ],
+  "en.select.female": [
+    "select"
+  ],
+  "en.select.unknown": [
+    "select"
+  ],
+  "en.select.missing": [
+    "select",
+    "ambiguous"
+  ],
+  "en.select.non-gender": [
+    "select"
+  ],
+  "en.select.suffix-collision": [
+    "select",
+    "syntax"
+  ],
+  "en.nested.gender-plural-interpolation": [
+    "nested",
+    "select",
+    "plural"
+  ],
+  "pl.nested.gender-plural-interpolation": [
+    "nested",
+    "select",
+    "plural"
+  ],
+  "pt-BR.nested.gender-plural-interpolation": [
+    "nested",
+    "select",
+    "plural"
+  ],
+  "en.nested.select-in-plural": [
+    "nested",
+    "select",
+    "plural"
+  ],
+  "en.escape.doubled-apostrophe": [
+    "escape"
+  ],
+  "en.escape.quoted-braces": [
+    "escape"
+  ],
+  "en.escape.lone-apostrophe": [
+    "escape"
+  ],
+  "en.malformed.unclosed": [
+    "malformed"
+  ],
+  "en.malformed.empty-argument": [
+    "malformed"
+  ],
+  "en.malformed.keyword-case": [
+    "malformed"
+  ],
+  "en.simple.missing": [
+    "simple"
+  ],
+  "en.simple.positional-missing": [
+    "simple",
+    "positional"
+  ],
+  "en.simple.decimal-thread-culture": [
+    "simple",
+    "number",
+    "culture"
+  ],
+  "pt-BR.simple.decimal-invariant-thread": [
+    "simple",
+    "number",
+    "culture"
+  ],
+  "en.simple.double": [
+    "simple",
+    "number"
+  ],
+  "en.simple.boolean": [
+    "simple"
+  ],
+  "en.number.argument": [
+    "number"
+  ],
+  "pt-BR.number.argument": [
+    "number"
+  ],
+  "en.date.short": [
+    "date"
+  ],
+  "en.selectordinal": [
+    "ordinal"
+  ],
+  "en.selectordinal.teen": [
+    "ordinal"
+  ],
+  "ar.rtl.latin-name": [
+    "rtl"
+  ],
+  "en.rtl.arabic-name": [
+    "rtl"
+  ],
+  "he.rtl.number": [
+    "rtl",
+    "plural"
+  ]
+}

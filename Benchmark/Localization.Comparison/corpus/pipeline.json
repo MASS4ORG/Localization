@@ -1,0 +1,321 @@
+{
+  "cases": [
+    {
+      "tables": {
+        "pt-BR": [
+          {
+            "key": "{0} has unsaved changes. Save them before closing?",
+            "source": "{0} has unsaved changes. Save them before closing?",
+            "translation": "{0} tem alterações não salvas. Salvar antes de fechar?"
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "pt-BR",
+      "key": "{0} has unsaved changes. Save them before closing?",
+      "fallback": "{0} has unsaved changes. Save them before closing?",
+      "formatArgs": [
+        "Main.scene"
+      ],
+      "id": "studio.unsaved-document.pt-BR",
+      "reference": "Main.scene tem alterações não salvas. Salvar antes de fechar?",
+      "culture": "pt-BR"
+    },
+    {
+      "tables": {
+        "pt-BR": [
+          {
+            "key": "{0} has unsaved changes. Save them before closing?",
+            "source": "{0} has unsaved changes. Save them before closing?",
+            "translation": "{0} tem alterações não salvas. Salvar antes de fechar?"
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "en",
+      "key": "{0} has unsaved changes. Save them before closing?",
+      "fallback": "{0} has unsaved changes. Save them before closing?",
+      "formatArgs": [
+        "Main.scene"
+      ],
+      "id": "studio.unsaved-document.en",
+      "reference": "Main.scene has unsaved changes. Save them before closing?",
+      "culture": "en-US"
+    },
+    {
+      "tables": {
+        "pt-BR": [
+          {
+            "key": "\"{0}\" is part of the prefab instance \"{1}\". Unpack the instance to change it?",
+            "source": "\"{0}\" is part of the prefab instance \"{1}\". Unpack the instance to change it?",
+            "translation": "\"{0}\" faz parte da instância de prefab \"{1}\". Desempacotar a instância para alterá-lo?"
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "pt-BR",
+      "key": "\"{0}\" is part of the prefab instance \"{1}\". Unpack the instance to change it?",
+      "fallback": "\"{0}\" is part of the prefab instance \"{1}\". Unpack the instance to change it?",
+      "formatArgs": [
+        "Door",
+        "House"
+      ],
+      "id": "studio.unpack-prefab.pt-BR",
+      "reference": "\"Door\" faz parte da instância de prefab \"House\". Desempacotar a instância para alterá-lo?",
+      "culture": "pt-BR"
+    },
+    {
+      "tables": {
+        "pt-BR": [
+          {
+            "key": "{0} has unsaved changes. Save them before closing?",
+            "source": "{0} has unsaved changes. Save them before closing?"
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "pt-BR",
+      "key": "{0} has unsaved changes. Save them before closing?",
+      "fallback": "{0} has unsaved changes. Save them before closing?",
+      "formatArgs": [
+        "Main.scene"
+      ],
+      "id": "studio.untranslated-source.pt-BR",
+      "reference": "Main.scene has unsaved changes. Save them before closing?",
+      "culture": "pt-BR"
+    },
+    {
+      "tables": {
+        "pt-BR": [
+          {
+            "key": "New Project…",
+            "source": "New Project…",
+            "translation": "Novo projeto…"
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "pt-BR",
+      "key": "New Project",
+      "fallback": "New Project",
+      "id": "studio.key-absent",
+      "reference": "New Project"
+    },
+    {
+      "tables": {
+        "en": []
+      },
+      "defaultLocale": "en",
+      "activeLocale": "en",
+      "key": "menu.missing",
+      "id": "key-missing-no-fallback",
+      "reference": "⟦menu.missing⟧"
+    },
+    {
+      "tables": {},
+      "defaultLocale": "en",
+      "activeLocale": "en",
+      "key": "files",
+      "fallback": "{count, plural, one {# file} other {# files}}",
+      "count": "2",
+      "id": "fallback-pattern-unformatted",
+      "reference": "2 files"
+    },
+    {
+      "tables": {
+        "pt-BR": [
+          {
+            "key": "File",
+            "source": "File",
+            "translation": "Arquivo"
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "pt-PT",
+      "key": "File",
+      "fallback": "File",
+      "id": "fallback.region-to-sibling-region"
+    },
+    {
+      "tables": {
+        "pt-BR": [
+          {
+            "key": "File",
+            "source": "File",
+            "translation": "Arquivo"
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "pt",
+      "key": "File",
+      "fallback": "File",
+      "id": "fallback.language-to-region"
+    },
+    {
+      "tables": {
+        "pt": [
+          {
+            "key": "File",
+            "source": "File",
+            "translation": "Arquivo"
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "pt-BR",
+      "key": "File",
+      "fallback": "File",
+      "id": "fallback.region-to-language",
+      "reference": "Arquivo"
+    },
+    {
+      "tables": {
+        "en": [
+          {
+            "key": "menu.file",
+            "source": "File"
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "de",
+      "key": "menu.file",
+      "id": "fallback.default-locale-table",
+      "reference": "File"
+    },
+    {
+      "tables": {
+        "pt-BR": [
+          {
+            "key": "File",
+            "source": "File",
+            "translation": "Arquivo"
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "PT-br",
+      "key": "File",
+      "fallback": "File",
+      "id": "locale.case-insensitive",
+      "reference": "Arquivo"
+    },
+    {
+      "tables": {
+        "pt-BR": [
+          {
+            "key": "suffix",
+            "source": " (copy)",
+            "translation": ""
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "pt-BR",
+      "key": "suffix",
+      "id": "translation.empty"
+    },
+    {
+      "tables": {
+        "en": [
+          {
+            "key": "files",
+            "source": "{count} files",
+            "plurals": {
+              "one": "# file",
+              "other": "# files"
+            }
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "en",
+      "key": "files",
+      "count": "1",
+      "id": "plurals-dictionary.en.one",
+      "reference": "1 file"
+    },
+    {
+      "tables": {
+        "en": [
+          {
+            "key": "files",
+            "source": "{count} files",
+            "plurals": {
+              "one": "# file",
+              "other": "# files"
+            }
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "en",
+      "key": "files",
+      "count": "2",
+      "id": "plurals-dictionary.en.other",
+      "reference": "2 files"
+    },
+    {
+      "tables": {
+        "ar": [
+          {
+            "key": "files",
+            "source": "{count} files",
+            "plurals": {
+              "one": "ملف واحد",
+              "other": "# ملف"
+            }
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "ar",
+      "key": "files",
+      "count": "2",
+      "id": "plurals-dictionary.ar.missing-category",
+      "reference": "2 ملف"
+    },
+    {
+      "tables": {
+        "pt-BR": [
+          {
+            "key": "files",
+            "source": "{count} files",
+            "plurals": {
+              "one": "# arquivo",
+              "other": "# arquivos"
+            }
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "pt-BR",
+      "key": "files",
+      "count": "0",
+      "id": "plurals-dictionary.pt-BR.zero",
+      "reference": "0 arquivo"
+    },
+    {
+      "tables": {
+        "en": [
+          {
+            "key": "files",
+            "source": "{count} files",
+            "plurals": {
+              "one": "# file",
+              "other": "# files"
+            }
+          }
+        ]
+      },
+      "defaultLocale": "en",
+      "activeLocale": "ar",
+      "key": "files",
+      "count": "1",
+      "id": "plurals-dictionary.fallback-locale-rules",
+      "reference": "1 file"
+    }
+  ]
+}

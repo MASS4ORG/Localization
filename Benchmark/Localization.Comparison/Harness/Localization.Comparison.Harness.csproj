@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    </PropertyGroup>
+    <ItemGroup>
+        <Content Include="../corpus/**/*.json" Link="corpus/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest"/>
+        <Content Include="../../../Localization.Tests/corpus/plurals.json" Link="corpus/plurals.json" CopyToOutputDirectory="PreserveNewest"/>
+        <Content Include="../../../Localization.Tests/corpus/format-edge.json" Link="corpus/format-edge.json" CopyToOutputDirectory="PreserveNewest"/>
+        <Content Include="../../../Localization.Tests/corpus/format-messages.json" Link="corpus/format-engine.json" CopyToOutputDirectory="PreserveNewest"/>
+    </ItemGroup>
+</Project>

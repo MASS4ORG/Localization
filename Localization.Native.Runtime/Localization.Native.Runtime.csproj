@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>Hardgate.Localization</AssemblyName></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Localization/Localization.csproj" />
+  </ItemGroup>
+</Project>

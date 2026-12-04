@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <ItemGroup>
+        <PackageReference Include="Prowl.Rosetta" Version="[3.9.3]" />
+    </ItemGroup>
+
+</Project>

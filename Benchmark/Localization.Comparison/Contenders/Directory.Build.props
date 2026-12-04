@@ -1,0 +1,23 @@
+<Project>
+    <!-- Keep the repository-wide settings, then add what every candidate runner shares -->
+    <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <OutputType>Exe</OutputType>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <IsPackable>false</IsPackable>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <RootNamespace>MASS4.LocalizationComparison.Candidates</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="$(MSBuildThisFileDirectory)../Harness/Localization.Comparison.Harness.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Using Include="System.Globalization" />
+        <Using Include="MASS4.LocalizationComparison" />
+    </ItemGroup>
+</Project>

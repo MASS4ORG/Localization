@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <ItemGroup>
+        <PackageReference Include="I18Next.Net" Version="[2.0.0]" />
+        <PackageReference Include="I18Next.Net.ICU" Version="[2.0.0]" />
+        <PackageReference Include="MessageFormat" Version="[8.0.0]" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Compile Include="../Candidate.I18NextNet/I18NextNetCandidates.cs" Link="I18NextNetCandidates.cs" />
+    </ItemGroup>
+
+</Project>

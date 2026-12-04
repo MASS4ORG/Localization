@@ -1,0 +1,593 @@
+{
+  "cases": [
+    {
+      "locale": "en",
+      "message": "{count, plural, one {# file} other {# files}}",
+      "count": "1",
+      "id": "en.plural.one",
+      "reference": "1 file"
+    },
+    {
+      "locale": "en",
+      "message": "{count, plural, one {# file} other {# files}}",
+      "count": "5",
+      "id": "en.plural.other",
+      "reference": "5 files"
+    },
+    {
+      "locale": "en",
+      "message": "{count, plural, one {# file} other {# files}}",
+      "count": "0",
+      "id": "en.plural.zero",
+      "reference": "0 files"
+    },
+    {
+      "locale": "en",
+      "message": "{count, plural, one {# file} other {# files}}",
+      "count": "-1",
+      "id": "en.plural.negative",
+      "reference": "-1 file"
+    },
+    {
+      "locale": "en",
+      "message": "{count, plural, one {# file} other {# files}}",
+      "count": "1234",
+      "id": "en.plural.grouping",
+      "reference": "1,234 files"
+    },
+    {
+      "locale": "en",
+      "message": "{count, plural, one {# file} other {# files}}",
+      "count": "1.0",
+      "id": "en.plural.visible-fraction"
+    },
+    {
+      "locale": "en",
+      "message": "{count, plural, =0 {No files} one {# file} other {# files}}",
+      "count": "0",
+      "id": "en.plural.exact-zero",
+      "reference": "No files"
+    },
+    {
+      "locale": "en",
+      "message": "{count, plural, =11 {eleven} =1 {exactly one} other {# items}}",
+      "count": "1",
+      "id": "en.plural.exact-ordering",
+      "reference": "exactly one"
+    },
+    {
+      "locale": "en",
+      "message": "{count, plural, one{# file} other{# files}}",
+      "count": "2",
+      "id": "en.plural.no-space-before-brace",
+      "reference": "2 files"
+    },
+    {
+      "locale": "en",
+      "message": "{count, plural,\n  one {# file}\n  other {# files}\n}",
+      "count": "1",
+      "id": "en.plural.multiline",
+      "reference": "1 file"
+    },
+    {
+      "locale": "en",
+      "message": "{count, plural, offset:1 =0 {Nobody} =1 {{host}} one {{host} and # other} other {{host} and # others}}",
+      "count": "3",
+      "values": {
+        "count": 3,
+        "host": "Ana"
+      },
+      "id": "en.plural.offset",
+      "reference": "Ana and 2 others"
+    },
+    {
+      "locale": "en",
+      "message": "{n, plural, one {# apple} other {# apples}}",
+      "values": {
+        "n": 1
+      },
+      "id": "en.plural.by-name.one",
+      "reference": "1 apple"
+    },
+    {
+      "locale": "en",
+      "message": "{n, plural, one {# apple} other {# apples}}",
+      "values": {
+        "n": 2
+      },
+      "id": "en.plural.by-name.other",
+      "reference": "2 apples"
+    },
+    {
+      "locale": "en",
+      "message": "{a, plural, one {# cat} other {# cats}} and {b, plural, one {# dog} other {# dogs}}",
+      "values": {
+        "a": 1,
+        "b": 3
+      },
+      "id": "en.plural.two-arguments",
+      "reference": "1 cat and 3 dogs"
+    },
+    {
+      "locale": "en",
+      "message": "{a, plural, one {# cat} other {# cats}} and {b, plural, one {# dog} other {# dogs}}",
+      "count": "1",
+      "values": {
+        "a": 1,
+        "b": 3
+      },
+      "id": "en.plural.two-arguments-with-count",
+      "reference": "1 cat and 3 dogs"
+    },
+    {
+      "locale": "en",
+      "message": "Item #{index}: {count, plural, one {# vote} other {# votes}}",
+      "count": "2",
+      "values": {
+        "index": 7,
+        "count": 2
+      },
+      "id": "en.hash.outside-plural",
+      "reference": "Item #7: 2 votes"
+    },
+    {
+      "locale": "en",
+      "message": "Rank #1",
+      "count": "3",
+      "id": "en.hash.literal-with-count",
+      "reference": "Rank #1"
+    },
+    {
+      "locale": "en",
+      "message": "Rank #1",
+      "id": "en.hash.literal-without-count",
+      "reference": "Rank #1"
+    },
+    {
+      "locale": "en",
+      "message": "{kind, select, other {# items}}",
+      "values": {
+        "kind": "box"
+      },
+      "id": "en.hash.inside-select",
+      "reference": "# items"
+    },
+    {
+      "locale": "en",
+      "message": "{count} files",
+      "count": "3",
+      "id": "en.count.implicit",
+      "reference": "3 files"
+    },
+    {
+      "locale": "en",
+      "message": "{count} files",
+      "count": "3",
+      "values": {
+        "other": 1
+      },
+      "id": "en.count.dropped-by-values"
+    },
+    {
+      "locale": "ar",
+      "message": "{count, plural, zero {لا ملفات} one {ملف واحد} two {ملفان} few {بضعة ملفات} many {ملفات كثيرة} other {ملفات}}",
+      "count": "0",
+      "id": "ar.plural.zero",
+      "reference": "لا ملفات"
+    },
+    {
+      "locale": "ar",
+      "message": "{count, plural, zero {لا ملفات} one {ملف واحد} two {ملفان} few {بضعة ملفات} many {ملفات كثيرة} other {ملفات}}",
+      "count": "1",
+      "id": "ar.plural.one",
+      "reference": "ملف واحد"
+    },
+    {
+      "locale": "ar",
+      "message": "{count, plural, zero {لا ملفات} one {ملف واحد} two {ملفان} few {بضعة ملفات} many {ملفات كثيرة} other {ملفات}}",
+      "count": "2",
+      "id": "ar.plural.two",
+      "reference": "ملفان"
+    },
+    {
+      "locale": "ar",
+      "message": "{count, plural, zero {لا ملفات} one {ملف واحد} two {ملفان} few {بضعة ملفات} many {ملفات كثيرة} other {ملفات}}",
+      "count": "103",
+      "id": "ar.plural.few",
+      "reference": "بضعة ملفات"
+    },
+    {
+      "locale": "ar",
+      "message": "{count, plural, zero {لا ملفات} one {ملف واحد} two {ملفان} few {بضعة ملفات} many {ملفات كثيرة} other {ملفات}}",
+      "count": "11",
+      "id": "ar.plural.many",
+      "reference": "ملفات كثيرة"
+    },
+    {
+      "locale": "ar",
+      "message": "{count, plural, zero {لا ملفات} one {ملف واحد} two {ملفان} few {بضعة ملفات} many {ملفات كثيرة} other {ملفات}}",
+      "count": "100",
+      "id": "ar.plural.other",
+      "reference": "ملفات"
+    },
+    {
+      "locale": "pl",
+      "message": "{count, plural, one {# plik} few {# pliki} many {# plików} other {# pliku}}",
+      "count": "1",
+      "id": "pl.plural.one",
+      "reference": "1 plik"
+    },
+    {
+      "locale": "pl",
+      "message": "{count, plural, one {# plik} few {# pliki} many {# plików} other {# pliku}}",
+      "count": "22",
+      "id": "pl.plural.few",
+      "reference": "22 pliki"
+    },
+    {
+      "locale": "pl",
+      "message": "{count, plural, one {# plik} few {# pliki} many {# plików} other {# pliku}}",
+      "count": "25",
+      "id": "pl.plural.many",
+      "reference": "25 plików"
+    },
+    {
+      "locale": "pl",
+      "message": "{count, plural, one {# plik} few {# pliki} many {# plików} other {# pliku}}",
+      "count": "12",
+      "id": "pl.plural.teen",
+      "reference": "12 plików"
+    },
+    {
+      "locale": "pl",
+      "message": "{count, plural, one {# plik} few {# pliki} many {# plików} other {# pliku}}",
+      "count": "1.5",
+      "id": "pl.plural.fraction",
+      "reference": "1,5 pliku"
+    },
+    {
+      "locale": "ru",
+      "message": "{count, plural, one {# файл} few {# файла} many {# файлов} other {# файла}}",
+      "count": "21",
+      "id": "ru.plural.one",
+      "reference": "21 файл"
+    },
+    {
+      "locale": "ru",
+      "message": "{count, plural, one {# файл} few {# файла} many {# файлов} other {# файла}}",
+      "count": "3",
+      "id": "ru.plural.few",
+      "reference": "3 файла"
+    },
+    {
+      "locale": "ru",
+      "message": "{count, plural, one {# файл} few {# файла} many {# файлов} other {# файла}}",
+      "count": "11",
+      "id": "ru.plural.many",
+      "reference": "11 файлов"
+    },
+    {
+      "locale": "ru",
+      "message": "{count, plural, one {# файл} few {# файла} many {# файлов} other {# файла}}",
+      "count": "1.5",
+      "id": "ru.plural.fraction",
+      "reference": "1,5 файла"
+    },
+    {
+      "locale": "ja",
+      "message": "{count, plural, other {#個のファイル}}",
+      "count": "1",
+      "id": "ja.plural.other-only",
+      "reference": "1個のファイル"
+    },
+    {
+      "locale": "ja",
+      "message": "{count, plural, one {# file} other {# files}}",
+      "count": "1",
+      "id": "ja.plural.english-shaped",
+      "reference": "1 files"
+    },
+    {
+      "locale": "pt-BR",
+      "message": "{count, plural, one {# arquivo} other {# arquivos}}",
+      "count": "0",
+      "id": "pt-BR.plural.zero",
+      "reference": "0 arquivo"
+    },
+    {
+      "locale": "pt-PT",
+      "message": "{count, plural, one {# arquivo} other {# arquivos}}",
+      "count": "0",
+      "id": "pt-PT.plural.zero",
+      "reference": "0 arquivos"
+    },
+    {
+      "locale": "pt-BR",
+      "message": "{count, plural, one {# arquivo} other {# arquivos}}",
+      "count": "1.5",
+      "id": "pt-BR.plural.fraction",
+      "reference": "1,5 arquivo"
+    },
+    {
+      "locale": "pt-PT",
+      "message": "{count, plural, one {# arquivo} other {# arquivos}}",
+      "count": "1.5",
+      "id": "pt-PT.plural.fraction",
+      "reference": "1,5 arquivos"
+    },
+    {
+      "locale": "pt-BR",
+      "message": "{count, plural, one {# arquivo} other {# arquivos}}",
+      "count": "1000000",
+      "id": "pt-BR.plural.million",
+      "reference": "1.000.000 arquivos"
+    },
+    {
+      "locale": "fr",
+      "message": "{count, plural, one {# fichier} many {# de fichiers} other {# fichiers}}",
+      "count": "1000000",
+      "id": "fr.plural.million",
+      "reference": "1\u202F000\u202F000 de fichiers"
+    },
+    {
+      "locale": "fr",
+      "message": "{count, plural, one {# fichier} many {# de fichiers} other {# fichiers}}",
+      "count": "1.5",
+      "id": "fr.plural.fraction",
+      "reference": "1,5 fichier"
+    },
+    {
+      "locale": "en",
+      "message": "{gender, select, female {She} male {He} other {They}} liked your post.",
+      "values": {
+        "gender": "female"
+      },
+      "id": "en.select.female",
+      "reference": "She liked your post."
+    },
+    {
+      "locale": "en",
+      "message": "{gender, select, female {She} male {He} other {They}} liked your post.",
+      "values": {
+        "gender": "nonbinary"
+      },
+      "id": "en.select.unknown",
+      "reference": "They liked your post."
+    },
+    {
+      "locale": "en",
+      "message": "{gender, select, female {She} male {He} other {They}} liked your post.",
+      "values": {},
+      "id": "en.select.missing"
+    },
+    {
+      "locale": "en",
+      "message": "{platform, select, windows {Press Ctrl} macos {Press ⌘} other {Press Ctrl}}",
+      "values": {
+        "platform": "macos"
+      },
+      "id": "en.select.non-gender",
+      "reference": "Press ⌘"
+    },
+    {
+      "locale": "en",
+      "message": "{who, select, someone {Someone} one {One} other {Other}}",
+      "values": {
+        "who": "one"
+      },
+      "id": "en.select.suffix-collision",
+      "reference": "One"
+    },
+    {
+      "locale": "en",
+      "message": "{gender, select, female {{name} sent you {count, plural, one {a message} other {# messages}}} male {{name} sent you {count, plural, one {a message} other {# messages}}} other {{name} sent you {count, plural, one {a message} other {# messages}}}}",
+      "count": "3",
+      "values": {
+        "gender": "female",
+        "name": "Ana",
+        "count": 3
+      },
+      "id": "en.nested.gender-plural-interpolation",
+      "reference": "Ana sent you 3 messages"
+    },
+    {
+      "locale": "pl",
+      "message": "{gender, select, female {{name} wysłała {count, plural, one {# wiadomość} few {# wiadomości} many {# wiadomości} other {# wiadomości}}} other {{name} wysłał {count, plural, one {# wiadomość} few {# wiadomości} many {# wiadomości} other {# wiadomości}}}}",
+      "count": "1",
+      "values": {
+        "gender": "female",
+        "name": "Ana",
+        "count": 1
+      },
+      "id": "pl.nested.gender-plural-interpolation",
+      "reference": "Ana wysłała 1 wiadomość"
+    },
+    {
+      "locale": "pt-BR",
+      "message": "{gender, select, female {{name} enviou {count, plural, one {# mensagem} other {# mensagens}}} other {{name} enviou {count, plural, one {# mensagem} other {# mensagens}}}}",
+      "count": "0",
+      "values": {
+        "gender": "female",
+        "name": "Ana",
+        "count": 0
+      },
+      "id": "pt-BR.nested.gender-plural-interpolation",
+      "reference": "Ana enviou 0 mensagem"
+    },
+    {
+      "locale": "en",
+      "message": "{count, plural, one {{gender, select, female {her file} other {their file}}} other {{gender, select, female {her # files} other {their # files}}}}",
+      "count": "2",
+      "values": {
+        "gender": "female",
+        "count": 2
+      },
+      "id": "en.nested.select-in-plural",
+      "reference": "her # files"
+    },
+    {
+      "locale": "en",
+      "message": "It''s {count, plural, one {# file} other {# files}}",
+      "count": "2",
+      "id": "en.escape.doubled-apostrophe",
+      "reference": "It's 2 files"
+    },
+    {
+      "locale": "en",
+      "message": "Use '{name}' literally",
+      "values": {
+        "name": "x"
+      },
+      "id": "en.escape.quoted-braces",
+      "reference": "Use {name} literally"
+    },
+    {
+      "locale": "en",
+      "message": "Don't Save",
+      "id": "en.escape.lone-apostrophe",
+      "reference": "Don't Save"
+    },
+    {
+      "locale": "en",
+      "message": "Set {x",
+      "values": {
+        "x": 1
+      },
+      "id": "en.malformed.unclosed"
+    },
+    {
+      "locale": "en",
+      "message": "Value: {}",
+      "id": "en.malformed.empty-argument"
+    },
+    {
+      "locale": "en",
+      "message": "{count, PLURAL, one {# file} other {# files}}",
+      "count": "2",
+      "id": "en.malformed.keyword-case"
+    },
+    {
+      "locale": "en",
+      "message": "{name} joined",
+      "values": {},
+      "id": "en.simple.missing",
+      "reference": "{name} joined"
+    },
+    {
+      "locale": "en",
+      "message": "{0} joined",
+      "id": "en.simple.positional-missing",
+      "reference": "{0} joined"
+    },
+    {
+      "locale": "en",
+      "message": "{amount} coins",
+      "values": {
+        "amount": 1.5
+      },
+      "id": "en.simple.decimal-thread-culture",
+      "reference": "1.5 coins",
+      "culture": "pt-BR"
+    },
+    {
+      "locale": "pt-BR",
+      "message": "{amount} moedas",
+      "values": {
+        "amount": 1.5
+      },
+      "id": "pt-BR.simple.decimal-invariant-thread",
+      "reference": "1,5 moedas"
+    },
+    {
+      "locale": "en",
+      "message": "Ratio {ratio}",
+      "values": {
+        "ratio": {
+          "type": "double",
+          "value": 0.1
+        }
+      },
+      "id": "en.simple.double",
+      "reference": "Ratio 0.1"
+    },
+    {
+      "locale": "en",
+      "message": "Enabled: {flag}",
+      "values": {
+        "flag": true
+      },
+      "id": "en.simple.boolean"
+    },
+    {
+      "locale": "en",
+      "message": "{amount, number} points",
+      "values": {
+        "amount": 1234.5
+      },
+      "id": "en.number.argument",
+      "reference": "1,234.5 points"
+    },
+    {
+      "locale": "pt-BR",
+      "message": "{amount, number} pontos",
+      "values": {
+        "amount": 1234.5
+      },
+      "id": "pt-BR.number.argument",
+      "reference": "1.234,5 pontos"
+    },
+    {
+      "locale": "en",
+      "message": "Saved {when, date, short}",
+      "values": {
+        "when": {
+          "type": "date",
+          "value": "2026-10-30T12:00:00"
+        }
+      },
+      "id": "en.date.short",
+      "reference": "Saved 10/30/26"
+    },
+    {
+      "locale": "en",
+      "message": "{n, selectordinal, one {#st} two {#nd} few {#rd} other {#th}} place",
+      "values": {
+        "n": 22
+      },
+      "id": "en.selectordinal",
+      "reference": "22nd place"
+    },
+    {
+      "locale": "en",
+      "message": "{n, selectordinal, one {#st} two {#nd} few {#rd} other {#th}} place",
+      "values": {
+        "n": 12
+      },
+      "id": "en.selectordinal.teen",
+      "reference": "12th place"
+    },
+    {
+      "locale": "ar",
+      "message": "{name} أرسل رسالة",
+      "values": {
+        "name": "Ana"
+      },
+      "id": "ar.rtl.latin-name"
+    },
+    {
+      "locale": "en",
+      "message": "{name} sent you a file",
+      "values": {
+        "name": "محمد"
+      },
+      "id": "en.rtl.arabic-name"
+    },
+    {
+      "locale": "he",
+      "message": "{count, plural, one {קובץ אחד} two {שני קבצים} other {# קבצים}}",
+      "count": "12",
+      "id": "he.rtl.number",
+      "reference": "12 קבצים"
+    }
+  ]
+}

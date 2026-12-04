@@ -1,0 +1,43 @@
+// MessageFormat for .NET
+// - MessageFormatterStringExtensionTests.cs
+// 
+// Author: Jeff Hansen <jeff@jeffijoe.com>
+// Copyright (C) Jeff Hansen 2015. All rights reserved.
+
+using System.Globalization;
+
+namespace MASS4.Localization.Tests;
+
+/// <summary>
+/// The message formatter string extension tests.
+/// </summary>
+public class MessageFormatterStringExtensionTests
+{
+    #region Public Methods and Operators
+
+    /// <summary>
+    /// The format message_with_multiple_tasks.
+    /// </summary>
+    /// <returns>
+    /// The <see cref="Task"/>.
+    /// </returns>
+    [Fact]
+    public async Task FormatMessageWithMultipleTasks()
+    {
+        const string pattern = "Copying {fileCount, plural, one {one file} other{# files}}.";
+
+        var en = CultureInfo.GetCultureInfo("en");
+
+        // 2 with the same message to test there are no issues with caching with multiple threads.
+        var t1 = Task.Run(() => MessageFormatter.Format(pattern, new { fileCount = 1 }, en));
+        var t2 = Task.Run(() => MessageFormatter.Format(pattern, new { fileCount = 1 }, en));
+        var t3 = Task.Run(() => MessageFormatter.Format(pattern, new { fileCount = 5 }, en));
+        await Task.WhenAll(t1, t2, t3);
+
+        Assert.Equal("Copying one file.", await t1);
+        Assert.Equal("Copying one file.", await t2);
+        Assert.Equal("Copying 5 files.", await t3);
+    }
+
+    #endregion
+}

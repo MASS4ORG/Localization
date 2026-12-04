@@ -1,0 +1,1 @@
+CLDR 48.1, official tag release-48-1 (2026-01-08). Both XML files match the official release byte-for-byte. Hashes and source are pinned in ../../cldr-manifest.json. Regeneration uses these checked-in files, never latest network data.

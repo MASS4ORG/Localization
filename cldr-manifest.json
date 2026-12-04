@@ -1,0 +1,36 @@
+{
+  "release": "48.1",
+  "tag": "release-48-1",
+  "source": "https://github.com/unicode-org/cldr/tree/release-48-1",
+  "files": [
+    {
+      "path": "Localization.Generator/data/plurals.xml",
+      "sha256": "d701d8b461afd2ba5eb21f9c1d645c8a661de225596afcf0f492ee36c69d727d"
+    },
+    {
+      "path": "Localization.Generator/data/ordinals.xml",
+      "sha256": "129bf4aa6f41d47931bf908ebaa261ec0b73b768f1fe3be90c06ab11fb49880a"
+    }
+  ],
+  "referenceFiles": [
+    {
+      "path": "data/cldr/48.1/en.xml",
+      "sha256": "416fb34c500e969a9e3e9bd1e363f8af5938df3cdda72aa7e636fa7e72123aae"
+    },
+    {
+      "path": "data/cldr/48.1/fr.xml",
+      "sha256": "ebc67e303a56940609c892ededb3697e3b291466cf9622dd2c389ad48872e98f"
+    }
+  ],
+  "localeFiles": [
+    {
+      "path": "data/cldr/48.1/supplementalData.xml",
+      "sha256": "5e7a48921647d6eee3e1fc571242c346b9a51ffdd908aacc47e5a4329ada0182"
+    },
+    {
+      "path": "data/cldr/48.1/likelySubtags.xml",
+      "sha256": "d7732172848cc2870d0d316818190e704bc6614486168dc52af56ee1427b6860"
+    }
+  ],
+  "localeResourceSha256": "23bcef4d1cc06fdae117c99bb3bc69552671b9921e2c51766c2ec5dc74ded1c6"
+}
