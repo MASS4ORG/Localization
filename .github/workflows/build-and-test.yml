@@ -1,7 +1,22 @@
 name: Build and test
-on: [push, pull_request, workflow_dispatch]
+on:
+  push:
+    branches-ignore:
+      - "renovate/**"
+    tags-ignore:
+      - "v*"
+  pull_request:
+  workflow_dispatch:
+
+env:
+  NUKE_TELEMETRY_OPTOUT: "1"
+  IGNORE_NORMALISATION_GIT_HEAD_MOVE: "1"
 permissions:
   contents: read
+concurrency:
+  group: build-and-test-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
     strategy:
@@ -16,6 +31,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          fetch-tags: true
       - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: |
@@ -37,6 +53,13 @@ jobs:
         run: ./build.ps1 PackNuGet --configuration Release
       - name: NativeAOT and full-trim checks
         run: dotnet run tools/VerifyNativeAot.cs
+      - name: Upload coverage report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: coverage-report-${{ matrix.os }}
+          path: coverage/
+          retention-days: 7
       - name: Retain native check results
         if: always()
         uses: actions/upload-artifact@v7
