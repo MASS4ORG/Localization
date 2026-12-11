@@ -3,7 +3,7 @@
         <AssemblyName>MASS4.Localization</AssemblyName>
         <RootNamespace>MASS4.Localization</RootNamespace>
         <PackageId>MASS4.Localization</PackageId>
-        <Version>6.0.0</Version>
+        <Version>6.0.1</Version>
         <Description>ICU MessageFormat runtime with generated CLDR plural rules.</Description>
         <Authors>Bruno Massa</Authors>
         <IsTrimmable>true</IsTrimmable>
@@ -21,6 +21,5 @@
         <None Include="../README.md" Pack="true" PackagePath="/"/>
         <None Include="../LICENSE" Pack="true" PackagePath="/"/>
         <None Include="../LICENSE-UNICODE" Pack="true" PackagePath="/"/>
-        <None Include="../Localization.Generator/bin/$(Configuration)/netstandard2.0/MASS4.Localization.Generator.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
     </ItemGroup>
 </Project>

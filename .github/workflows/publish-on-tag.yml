@@ -40,6 +40,10 @@ jobs:
                       11.0.x
             - name: "Restore, compile and test"
               run: ./build.sh TestReport --configuration Release --verbosity minimal
+            - name: "Pack and verify packages with a real consumer"
+              run: |
+                  ./build.sh PackNuGet --configuration Release --verbosity minimal
+                  dotnet run tools/VerifyPackages.cs
             - name: "NuGet login (OIDC -> short-lived API key)"
               uses: NuGet/login@v1
               id: nuget-login

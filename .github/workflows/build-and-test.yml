@@ -51,6 +51,8 @@ jobs:
       - name: Pack NuGet packages
         shell: pwsh
         run: ./build.ps1 PackNuGet --configuration Release
+      - name: Verify packages with a real consumer
+        run: dotnet run tools/VerifyPackages.cs
       - name: NativeAOT and full-trim checks
         run: dotnet run tools/VerifyNativeAot.cs
       - name: Upload coverage report
